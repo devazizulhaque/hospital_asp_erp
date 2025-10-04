@@ -1,0 +1,161 @@
+Hospital.sln                      // Solution file containing all projects
+│
+├── 📂 Hospital.Domain
+│   ├── Entities
+│   │   └── Movie.cs                           // Core business entity
+│   ├── ValueObjects                          // Immutable objects representing domain concepts
+│   ├── Enums                                 // Domain-specific enumerations
+│   └── Exceptions                            // Custom domain exceptions
+│
+├── 📂 Hospital.Application
+│   ├── Service 
+│   │   └── Contracts  
+│   │         └── IMovieService.cs             // Interface for Movie service
+│   │   └── Implementation
+│   │         └── MovieService.cs              // Implementation of business logic  
+│   ├── Repository
+│   │   └── Contracts  
+│   │         └── IBaseRepository.cs           // Interface for data access
+│   │         └── IMovieRepository.cs         // Extends IBaseRepository for movie data access
+│   │   └── Implementation
+│   │         └── BaseRepository.cs           // Generic implementation of repository interfaces
+│   │         └── MovieRepository.cs          // Extends BaseRepository for movie-specific data access
+│   ├── DTOs
+│   │   └── MovieDto.cs                       // Data Transfer Objects for external communication
+│   ├── Validators
+│   │   └── MovieValidator.cs                 // Validation rules for Movie entity/DTO
+│   └── UseCases
+│       └── GetMoviesUseCase.cs               // Encapsulated application use case for getting movies
+│
+├── 📂 Hospital.Infrastructure
+│   ├── Persistence
+│   │   ├── AppDbContext.cs                   // EF Core DbContext for database
+│   │   └── Configurations/                   // EntityTypeConfiguration classes
+│   └── ExternalServices
+│       └── ThirdPartyApiService.cs           // Integration with external APIs
+│
+├── 📂 Hospital.WebUI                // Presentation layer for MVC
+│   ├── Controllers
+│   │   └── MovieController.cs                // Handles HTTP requests and responses for Movies
+│   ├── Views
+│   │   ├── Shared/                           // Layouts, partial views, shared UI components
+│   │   ├── Home/                             // Default home page views
+│   │   └── Movie/
+│   │       └── Index.cshtml                  // MVC view for listing movies
+│   ├── ViewModels
+│   │   └── MovieViewModel.cs                 // View-specific models for rendering UI
+│   ├── wwwroot/                              // Static assets (CSS, JS, images, libraries)
+│   │   ├── css/
+│   │   ├── js/
+│   │   └── lib/
+│   ├── Program.cs                            // Entry point for the application
+│   ├── Startup.cs                            // Optional: Middleware, services, DI configuration
+│   ├── appsettings.json                      // Configuration settings
+│   └── (Middlewares, Filters, Dependency Injection)
+│
+└── 📂 Tests
+    ├── Hospital.UnitTests           // Unit tests for Application & Domain layers
+    └── Hospital.IntegrationTests    // Integration tests (DB, API, Endpoints)
+
+start this project step by step
+
+
+
+
+# dotnet tool install --global dotnet-ef
+
+
+
+mkdir HospitalDemo
+cd HospitalDemo
+
+dotnet new sln -n HospitalDemo
+
+1) Create the solution and projects (dotnet CLI)
+
+Run these commands from an empty parent folder:
+
+dotnet new classlib -n Hospital.Domain
+dotnet new classlib -n Hospital.Application
+dotnet new classlib -n Hospital.Infrastructure
+dotnet new mvc      -n Hospital.WebUI
+dotnet new xunit    -n Hospital.UnitTests
+dotnet new xunit    -n Hospital.IntegrationTests
+
+# add projects to solution
+dotnet sln add Hospital.Domain/Hospital.Domain.csproj
+dotnet sln add Hospital.Application/Hospital.Application.csproj
+dotnet sln add Hospital.Infrastructure/Hospital.Infrastructure.csproj
+dotnet sln add Hospital.WebUI/Hospital.WebUI.csproj
+dotnet sln add Hospital.UnitTests/Hospital.UnitTests.csproj
+dotnet sln add Hospital.IntegrationTests/Hospital.IntegrationTests.csproj
+
+
+2) Wire project references (clean architecture dependency direction)
+
+Outer projects reference inner ones. Apply these:
+# Application depends on Domain
+dotnet add Hospital.Application reference Hospital.Domain
+
+# Infrastructure implements application interfaces & needs Domain
+dotnet add Hospital.Infrastructure reference Hospital.Application
+dotnet add Hospital.Infrastructure reference Hospital.Domain
+
+# WebUI (host) depends on Application and references Infrastructure to register DI
+dotnet add Hospital.WebUI reference Hospital.Application
+dotnet add Hospital.WebUI reference Hospital.Infrastructure
+
+# Tests
+dotnet add Hospital.UnitTests reference Hospital.Application
+dotnet add Hospital.UnitTests reference Hospital.Domain
+
+dotnet add Hospital.IntegrationTests reference Hospital.Infrastructure
+dotnet add Hospital.IntegrationTests reference Hospital.WebUI
+
+
+3) Add essential NuGet packages
+Below are recommended packages and target projects. Run these commands:
+
+# Infrastructure (EF Core + SQLite for quick dev)
+dotnet add Hospital.Infrastructure package Microsoft.EntityFrameworkCore.Sqlite
+dotnet add Hospital.Infrastructure package Microsoft.EntityFrameworkCore.Design
+
+# Application (mapping + validation)
+dotnet add Hospital.Application package AutoMapper
+dotnet add Hospital.Application package FluentValidation
+
+# WebUI (DI helpers, automapper integration, FluentValidation MVC integration, logging)
+dotnet add Hospital.WebUI package AutoMapper.Extensions.Microsoft.DependencyInjection
+dotnet add Hospital.WebUI package FluentValidation.AspNetCore
+dotnet add Hospital.WebUI package Serilog.AspNetCore
+
+# Tests
+dotnet add Hospital.UnitTests package Moq
+dotnet add Hospital.UnitTests package FluentAssertions
+dotnet add Hospital.UnitTests package Microsoft.EntityFrameworkCore.InMemory
+
+# Optional nice-to-have
+dotnet add Hospital.Application package Ardalis.GuardClauses
+dotnet add Hospital.Infrastructure package Bogus
+
+
+14 — Next steps & improvements
+Add ASP.NET Identity (authentication/roles).
+Expose a REST API (Add Controllers in Hospital.WebAPI project).
+Add MediatR and implement Use Cases as requests/handlers.
+Add CQRS read models for heavy reporting queries.
+Add logging (Serilog sinks), Health Checks, rate limiting.
+Containerize (Docker) & add GitHub Actions for CI (build & test).
+Add integration tests using TestServer or WebApplicationFactory.
+
+
+use libary 
+using Microsoft.AspNetCore.Identity;
+using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
+dotnet add package Microsoft.EntityFrameworkCore.SqlServer
+dotnet add package Microsoft.EntityFrameworkCore.Tools
+dotnet add reference ..\Hospital.Domain\Hospital.Domain.csproj
+
+//migration
+dotnet ef migrations add AddUrlMask -p Hospital.Infrastructure -s Hospital.WebUI
+dotnet ef database update -p Hospital.Infrastructure -s Hospital.WebUI

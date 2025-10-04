@@ -1,0 +1,71 @@
+﻿@model Hospital.Application.DTOs.LoginDto
+@{
+    ViewData["Title"] = "Login";
+    Layout = "~/Views/Shared/_AuthLayout.cshtml";
+}
+<form asp-action="Login" method="post">
+    @Html.AntiForgeryToken()
+    <div class="login-userset">
+        <div class="login-userheading">
+            <h3>Sign In</h3>
+            <h4>Access the Dreamspos panel using your email and passcode.</h4>
+        </div>
+        <div class="form-login">
+            <label class="form-label">Email Address</label>
+            <div class="form-addons">
+                <input type="text" class="form-control">
+                <img src="assets/img/icons/mail.svg" alt="img">
+            </div>
+        </div>
+        <div class="form-login">
+            <label>Password</label>
+            <div class="pass-group">
+                <input type="password" class="pass-input">
+                <span class="fas toggle-password fa-eye-slash"></span>
+            </div>
+        </div>
+        <div class="form-login authentication-check">
+            <div class="row">
+                <div class="col-6">
+                    <div class="custom-control custom-checkbox">
+                        <label class="checkboxs ps-4 mb-0 pb-0 line-height-1">
+                            <input type="checkbox">
+                            <span class="checkmarks"></span>Remember me
+                        </label>
+                    </div>
+                </div>
+                <div class="col-6 text-end">
+                    <a class="forgot-link" href="forgot-password-3.html">Forgot Password?</a>
+                </div>
+            </div>
+        </div>
+        <div class="form-login">
+            <button class="btn btn-login" type="submit">Sign In</button>
+        </div>
+        <div class="signinform">
+            <h4>New on our platform?<a href="register-3.html" class="hover-a"> Create an account</a></h4>
+        </div>
+        <div class="form-setlogin or-text">
+            <h4>OR</h4>
+        </div>
+        <div class="form-sociallink">
+            <ul class="d-flex">
+                <li>
+                    <a href="javascript:void(0);" class="facebook-logo">
+                        <img src="assets/img/icons/facebook-logo.svg" alt="Facebook">
+                    </a>
+                </li>
+                <li>
+                    <a href="javascript:void(0);">
+                        <img src="assets/img/icons/google.png" alt="Google">
+                    </a>
+                </li>
+                <li>
+                    <a href="javascript:void(0);" class="apple-logo">
+                        <img src="assets/img/icons/apple-logo.svg" alt="Apple">
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</form>
