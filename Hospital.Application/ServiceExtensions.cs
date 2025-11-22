@@ -1,19 +1,21 @@
-﻿using Hospital.Application.Services.Contracts;
-using Hospital.Application.Services.Implementation;
-using Microsoft.Extensions.DependencyInjection;
+﻿using Microsoft.Extensions.DependencyInjection;
 using System.Reflection;
+using Hospital.Application.Services.Contracts;
 
-namespace Hospital.Infrastructure.Persistence
+namespace Hospital.Application
 {
     public static class ServiceExtensions
     {
         public static IServiceCollection AddApplicationServices(this IServiceCollection services)
         {
-            // Load the assembly where your Application services live
-            var assembly = typeof(IAuthService).Assembly;
+            // Use a type from Application assembly
+            var assembly = Assembly.GetAssembly(typeof(IAuthService));
 
             foreach (var type in assembly.GetTypes())
             {
+                if (!type.IsClass || type.IsAbstract)
+                    continue;
+
                 var interfaceType = type.GetInterface("I" + type.Name);
                 if (interfaceType != null)
                 {

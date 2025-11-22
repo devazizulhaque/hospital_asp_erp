@@ -1,29 +1,33 @@
 ﻿using Hospital.Application.Services.Contracts;
+using Microsoft.AspNetCore.Http;
+using System;
 
 namespace Hospital.WebUI.Middlewares
 {
-    public class UrlMaskRequestMiddleware(RequestDelegate next)
+    public class UrlMaskRequestMiddleware : IMiddleware
     {
-        private readonly RequestDelegate _next = next;
+        private readonly IUrlMaskService _urlMaskService;
 
-        public async Task InvokeAsync(HttpContext context, IUrlMaskService urlMaskService)
+        public UrlMaskRequestMiddleware(IUrlMaskService urlMaskService)
         {
-            var path = context.Request.Path.Value.TrimStart('/');
+            _urlMaskService = urlMaskService;
+        }
+
+        public async Task InvokeAsync(HttpContext context, RequestDelegate next)
+        {
+            var path = context.Request.Path.Value?.TrimStart('/');
             if (!string.IsNullOrEmpty(path))
             {
                 try
                 {
-                    var original = urlMaskService.Unmask(path);
+                    var original = _urlMaskService.Unmask(path);
                     if (!string.IsNullOrEmpty(original))
                         context.Request.Path = original;
                 }
-                catch
-                {
-                    // Ignore if unmask fails (invalid URL)
-                }
+                catch { }
             }
 
-            await _next(context);
+            await next(context);
         }
     }
 }

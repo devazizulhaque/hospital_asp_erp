@@ -18,9 +18,9 @@ namespace Hospital.Application.Repository.Implementation
             return await _userManager.FindByEmailAsync(email);
         }
 
-        public async Task<bool> CreateUserAsync(ApplicationUser user, string password)
+        public async Task<bool> CreateUserAsync(ApplicationUser user)
         {
-            var result = await _userManager.CreateAsync(user, password);
+            var result = await _userManager.CreateAsync(user);
             return result.Succeeded;
         }
 

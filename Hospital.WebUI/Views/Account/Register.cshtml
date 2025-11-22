@@ -3,82 +3,83 @@
     ViewData["Title"] = "Register";
     Layout = "~/Views/Shared/_AuthLayout.cshtml";
 }
+
 <form asp-action="Register" method="post">
+    @Html.AntiForgeryToken()
     <div class="login-userset">
         <div class="login-userheading">
             <h3>Register</h3>
             <h4>Create New Dreamspos Account</h4>
         </div>
-        <div class="form-login">
-            <label>Name</label>
-            <div class="form-addons">
-                <input type="text" class="form-control">
-                <img src="assets/img/icons/user-icon.svg" alt="img">
+
+        <div class="d-flex gap-2">
+            <div class="form-login">
+                <label asp-for="FirstName"></label>
+                <div class="form-addons">
+                    <input asp-for="FirstName" class="form-control" />
+                    <img src="~/img/icons/users1.svg" alt="img">
+                </div>
+                <span asp-validation-for="FirstName" class="text-danger"></span>
+            </div>
+
+            <div class="form-login">
+                <label asp-for="LastName"></label>
+                <div class="form-addons">
+                    <input asp-for="LastName" class="form-control" />
+                    <img src="~/img/icons/users1.svg" alt="img">
+                </div>
+                <span asp-validation-for="LastName" class="text-danger"></span>
             </div>
         </div>
+
         <div class="form-login">
-            <label>Email Address</label>
+            <label asp-for="Email"></label>
             <div class="form-addons">
-                <input type="text" class="form-control">
-                <img src="assets/img/icons/mail.svg" alt="img">
+                <input asp-for="Email" class="form-control" />
+                <img src="~/img/icons/mail.svg" alt="img">
             </div>
+            <span asp-validation-for="Email" class="text-danger"></span>
         </div>
+
         <div class="form-login">
-            <label>Password</label>
+            <label asp-for="Password"></label>
             <div class="pass-group">
-                <input type="password" class="pass-input">
+                <input asp-for="Password" type="password" class="pass-input" />
                 <span class="fas toggle-password fa-eye-slash"></span>
             </div>
+            <span asp-validation-for="Password" class="text-danger"></span>
         </div>
+
         <div class="form-login">
-            <label>Confirm Passworrd</label>
+            <label asp-for="ConfirmPassword"></label>
             <div class="pass-group">
-                <input type="password" class="pass-inputs">
+                <input asp-for="ConfirmPassword" type="password" class="pass-inputs" />
                 <span class="fas toggle-passwords fa-eye-slash"></span>
             </div>
+            <span asp-validation-for="ConfirmPassword" class="text-danger"></span>
         </div>
+
         <div class="form-login authentication-check">
-            <div class="row">
-                <div class="col-sm-8">
-                    <div class="custom-control custom-checkbox justify-content-start">
-                        <div class="custom-control custom-checkbox">
-                            <label class="checkboxs ps-4 mb-0 pb-0 line-height-1">
-                                <input type="checkbox">
-                                <span class="checkmarks"></span>I agree to the <a href="#" class="hover-a">Terms & Privacy</a>
-                            </label>
-                        </div>
-                    </div>
-                </div>
-            </div>
+            <label class="checkboxs ps-4 mb-0 pb-0 line-height-1">
+                <input type="checkbox" required />
+                <span class="checkmarks"></span> I agree to the
+                <a href="#" class="hover-a">Terms & Privacy</a>
+            </label>
         </div>
+
         <div class="form-login">
             <button type="submit" class="btn btn-login">Sign Up</button>
         </div>
-        <div class="signinform">
-            <h4>Already have an account ? <a href="signin-3.html" class="hover-a">Sign In Instead</a></h4>
-        </div>
-        <div class="form-setlogin or-text">
-            <h4>OR</h4>
-        </div>
-        <div class="form-sociallink">
-            <ul class="d-flex">
-                <li>
-                    <a href="javascript:void(0);" class="facebook-logo">
-                        <img src="assets/img/icons/facebook-logo.svg" alt="Facebook">
-                    </a>
-                </li>
-                <li>
-                    <a href="javascript:void(0);">
-                        <img src="assets/img/icons/google.png" alt="Google">
-                    </a>
-                </li>
-                <li>
-                    <a href="javascript:void(0);" class="apple-logo">
-                        <img src="assets/img/icons/apple-logo.svg" alt="Apple">
-                    </a>
-                </li>
 
-            </ul>
+        <div class="signinform">
+            <h4>
+                Already have an account?
+                <a asp-action="Login" asp-controller="Auth" class="hover-a">Sign In Instead</a>
+            </h4>
         </div>
     </div>
 </form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

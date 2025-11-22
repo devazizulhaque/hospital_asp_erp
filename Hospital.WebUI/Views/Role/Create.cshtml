@@ -1,0 +1,13 @@
+﻿@{
+    ViewData["Title"] = "Role";
+}
+
+<h2>Create Role</h2>
+<form asp-action="Create" method="post">
+    @Html.AntiForgeryToken()
+    <div class="form-group">
+        <label>Role Name</label>
+        <input type="text" name="roleName" class="form-control" />
+    </div>
+    <button class="btn btn-success mt-2">Create</button>
+</form>

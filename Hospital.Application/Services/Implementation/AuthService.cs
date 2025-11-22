@@ -1,82 +1,83 @@
 ﻿using Hospital.Application.DTOs;
-using Hospital.Application.Repository.Contracts;
 using Hospital.Application.Services.Contracts;
 using Hospital.Domain.Entities;
-using Microsoft.Extensions.Configuration;
-using Microsoft.IdentityModel.JsonWebTokens;
-using Microsoft.IdentityModel.Tokens;
-using System;
-using System.Collections.Generic;
-using System.IdentityModel.Tokens.Jwt;
-using System.Linq;
-using System.Security.Claims;
-using System.Text;
+using Microsoft.AspNetCore.Identity;
 using System.Threading.Tasks;
-using JwtRegisteredClaimNames = System.IdentityModel.Tokens.Jwt.JwtRegisteredClaimNames;
 
 namespace Hospital.Application.Services.Implementation
 {
-    public class AuthService(IUserRepository userRepository, IConfiguration config) : IAuthService
+    public class AuthService : IAuthService
     {
-        private readonly IUserRepository _userRepository = userRepository;
-        private readonly IConfiguration _config = config;
+        private readonly UserManager<ApplicationUser> _userManager;
+        private readonly SignInManager<ApplicationUser> _signInManager;
+        private readonly RoleManager<IdentityRole<long>> _roleManager;
 
+        public AuthService(UserManager<ApplicationUser> userManager,
+                           SignInManager<ApplicationUser> signInManager,
+                           RoleManager<IdentityRole<long>> roleManager)
+        {
+            _userManager = userManager;
+            _signInManager = signInManager;
+            _roleManager = roleManager;
+        }
+
+        // Register and auto-login
         public async Task<AuthResponseDto?> RegisterAsync(RegisterDto dto)
         {
-            var existingUser = await _userRepository.FindByEmailAsync(dto.Email);
+            // Check if user exists
+            var existingUser = await _userManager.FindByEmailAsync(dto.Email);
             if (existingUser != null) return null;
 
+            var username = dto.Email.Split('@')[0];
             var user = new ApplicationUser
             {
-                UserName = dto.Email,
+                UserName = username,
                 Email = dto.Email,
                 FirstName = dto.FirstName,
-                LastName = dto.LastName,
+                LastName = dto.LastName
             };
 
-            var created = await _userRepository.CreateUserAsync(user, dto.Password);
-            if (!created) return null;
+            // Create user with hashed password
+            var result = await _userManager.CreateAsync(user, dto.Password);
+            if (!result.Succeeded) return null;
 
-            return GenerateToken(user);
-        }
-
-        public async Task<AuthResponseDto?> LoginAsync(LoginDto dto)
-        {
-            var user = await _userRepository.FindByEmailAsync(dto.Email);
-            if (user == null) return null;
-
-            var validPassword = await _userRepository.CheckPasswordAsync(user, dto.Password);
-            if (!validPassword) return null;
-
-            return GenerateToken(user);
-        }
-
-        private AuthResponseDto GenerateToken(ApplicationUser user)
-        {
-            var key = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(_config["Jwt:Key"]!));
-            var creds = new SigningCredentials(key, SecurityAlgorithms.HmacSha256);
-
-            var claims = new[]
+            // ✅ Ensure "User" role exists
+            if (!await _roleManager.RoleExistsAsync("User"))
             {
-                new Claim(JwtRegisteredClaimNames.Sub, user.Id.ToString()),
-                new Claim(JwtRegisteredClaimNames.Email, user.Email!),
-                new Claim("firstName", user.FirstName ?? ""),
-                new Claim("lastName", user.LastName ?? ""),
-            };
+                await _roleManager.CreateAsync(new IdentityRole<long>("User"));
+            }
 
-            var token = new JwtSecurityToken(
-                issuer: _config["Jwt:Issuer"],
-                audience: _config["Jwt:Audience"],
-                claims: claims,
-                expires: DateTime.UtcNow.AddHours(2),
-                signingCredentials: creds);
+            // Assign the role to the user
+            await _userManager.AddToRoleAsync(user, "User");
+
+            // Auto-login
+            await _signInManager.SignInAsync(user, isPersistent: true);
 
             return new AuthResponseDto
             {
-                Token = new JwtSecurityTokenHandler().WriteToken(token),
                 UserId = user.Id.ToString(),
-                Email = user.Email!
+                Email = user.Email,
+                FullName = $"{user.FirstName} {user.LastName}"
             };
+        }
+
+        // Login
+        public async Task<SignInResult> LoginAsync(LoginDto dto)
+        {
+            var user = await _userManager.FindByEmailAsync(dto.Email);
+            if (user == null) return SignInResult.Failed;
+
+            return await _signInManager.PasswordSignInAsync(
+                user.UserName,
+                dto.Password,
+                dto.RememberMe,
+                lockoutOnFailure: false);
+        }
+
+        // Logout
+        public async Task LogoutAsync()
+        {
+            await _signInManager.SignOutAsync();
         }
     }
 }

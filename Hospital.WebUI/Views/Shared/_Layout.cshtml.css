@@ -46,3 +46,6 @@ button.accept-policy {
   white-space: nowrap;
   line-height: 60px;
 }
+.login-wrapper .login-content .form-login label{
+    margin: 0px !important;
+}

@@ -1,20 +1,18 @@
 ﻿using Hospital.Application.DTOs;
 using Hospital.Application.Services.Contracts;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+using Microsoft.AspNetCore.Identity;
 
-namespace Hospital.Application.UseCases
+public class LoginUserUseCase
 {
-    public class LoginUserUseCase(IAuthService authService)
-    {
-        private readonly IAuthService _authService = authService;
+    private readonly IAuthService _authService;
 
-        public async Task<AuthResponseDto?> Execute(LoginDto dto)
-        {
-            return await _authService.LoginAsync(dto);
-        }
+    public LoginUserUseCase(IAuthService authService)
+    {
+        _authService = authService;
+    }
+
+    public async Task<SignInResult> Execute(LoginDto dto)
+    {
+        return await _authService.LoginAsync(dto);
     }
 }

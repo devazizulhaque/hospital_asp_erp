@@ -8,13 +8,19 @@ using System.Threading.Tasks;
 
 namespace Hospital.Application.UseCases
 {
-    public class RegisterUserUseCase(IAuthService authService)
+    public class RegisterUserUseCase
     {
-        private readonly IAuthService _authService = authService;
+        private readonly IAuthService _authService;
+
+        public RegisterUserUseCase(IAuthService authService)
+        {
+            _authService = authService;
+        }
 
         public async Task<AuthResponseDto?> Execute(RegisterDto dto)
         {
             return await _authService.RegisterAsync(dto);
         }
+
     }
 }

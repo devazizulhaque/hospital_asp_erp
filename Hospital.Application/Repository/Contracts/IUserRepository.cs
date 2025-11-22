@@ -10,7 +10,7 @@ namespace Hospital.Application.Repository.Contracts
     public interface IUserRepository
     {
         Task<ApplicationUser?> FindByEmailAsync(string email);
-        Task<bool> CreateUserAsync(ApplicationUser user, string password);
+        Task<bool> CreateUserAsync(ApplicationUser user);
         Task<bool> CheckPasswordAsync(ApplicationUser user, string password);
     }
 }

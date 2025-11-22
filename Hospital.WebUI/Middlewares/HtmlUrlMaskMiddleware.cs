@@ -1,53 +1,61 @@
 ﻿using Hospital.Application.Services.Contracts;
+using Microsoft.AspNetCore.Http;
+using System.IO;
+using System.Text;
 using System.Text.RegularExpressions;
 
 namespace Hospital.WebUI.Middlewares
 {
-    public class HtmlUrlMaskMiddleware
+    public class HtmlUrlMaskMiddleware : IMiddleware
     {
-        private readonly RequestDelegate _next;
+        private readonly IUrlMaskService _urlMaskService;
 
-        public HtmlUrlMaskMiddleware(RequestDelegate next)
+        public HtmlUrlMaskMiddleware(IUrlMaskService urlMaskService)
         {
-            _next = next;
+            _urlMaskService = urlMaskService;
         }
 
-        public async Task InvokeAsync(HttpContext context, IUrlMaskService urlMaskService)
+        public async Task InvokeAsync(HttpContext context, RequestDelegate next)
         {
-            var originalBody = context.Response.Body;
-            using var newBody = new MemoryStream();
-            context.Response.Body = newBody;
+            var originalBodyStream = context.Response.Body;
+            await using var responseBody = new MemoryStream();
+            context.Response.Body = responseBody;
 
-            await _next(context);
+            await next(context);
 
-            newBody.Seek(0, SeekOrigin.Begin);
-            string html = new StreamReader(newBody).ReadToEnd();
+            context.Response.Body = originalBodyStream;
 
-            if (context.Response.ContentType != null && context.Response.ContentType.Contains("text/html"))
+            if (!string.IsNullOrEmpty(context.Response.ContentType) &&
+                context.Response.ContentType.Contains("text/html", StringComparison.OrdinalIgnoreCase))
             {
-                // Mask all <a href="/..."> links, ignore static files
+                responseBody.Seek(0, SeekOrigin.Begin);
+                var html = await new StreamReader(responseBody).ReadToEndAsync();
+
                 html = Regex.Replace(html, "<a\\s+[^>]*href=\"(/[^\"#?]+)\"",
                     match =>
                     {
                         var originalUrl = match.Groups[1].Value;
 
-                        if (originalUrl.StartsWith("/css") || originalUrl.StartsWith("/js") || originalUrl.StartsWith("/lib"))
+                        // Skip static files & authentication
+                        if (originalUrl.StartsWith("/css") ||
+                            originalUrl.StartsWith("/js") ||
+                            originalUrl.StartsWith("/lib") ||
+                            originalUrl.StartsWith("/img") ||
+                            originalUrl.StartsWith("/Account", StringComparison.OrdinalIgnoreCase))
                             return match.Value;
 
-                        var masked = urlMaskService.Mask(originalUrl);
+                        var masked = _urlMaskService.Mask(originalUrl).TrimStart('/');
                         return match.Value.Replace(originalUrl, "/" + masked);
                     }, RegexOptions.IgnoreCase);
 
-                context.Response.Body = originalBody;
+                context.Response.ContentLength = Encoding.UTF8.GetByteCount(html);
                 await context.Response.WriteAsync(html);
             }
             else
             {
-                newBody.Seek(0, SeekOrigin.Begin);
-                context.Response.Body = originalBody;
-                await newBody.CopyToAsync(context.Response.Body);
+                responseBody.Seek(0, SeekOrigin.Begin);
+                await responseBody.CopyToAsync(originalBodyStream);
             }
         }
     }
-
 }

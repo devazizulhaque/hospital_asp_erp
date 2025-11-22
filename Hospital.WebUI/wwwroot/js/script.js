@@ -21,6 +21,7 @@ $(document).ready(function() {
     });
 
 
+    if (localStorage.theme) document.documentElement.setAttribute("data-layout-mode", localStorage.theme);
 
     //theme Settings 
 
@@ -1039,7 +1040,7 @@ $(document).ready(function() {
     '<span class="status-text">LTR</span>' +
     '</div>' +
     '<div class="layout-img">' +
-    '<img class="img-fliud" src="assets/backend/images/theme/layout-ltr.png" alt="layout">' +
+    '<img class="img-fliud" src="assets/img/theme/layout-ltr.png" alt="layout">' +
     '</div>' +
     '</div>' +
     '</div>' +
@@ -1053,7 +1054,7 @@ $(document).ready(function() {
     '<span class="status-text">RTL</span>' +
     '</div>' +
     '<div class="layout-img">' +
-    '<img class="img-fliud" src="assets/backend/images/theme/layout-rtl.png" alt="layout">' +
+    '<img class="img-fliud" src="assets/img/theme/layout-rtl.png" alt="layout">' +
     '</div>' +
     '</div>' +
     '</div>' +
@@ -1069,7 +1070,7 @@ $(document).ready(function() {
     '<span class="status-text">Boxed</span>' +
     '</div>' +
     '<div class="layout-img">' +
-    '<img class="img-fliud" src="assets/backend/images/theme/layout-04.png" alt="layout">' +
+    '<img class="img-fliud" src="assets/img/theme/layout-04.png" alt="layout">' +
     '</div>' +
     '</div>' +
     '</div>' +
@@ -1083,7 +1084,7 @@ $(document).ready(function() {
     '<span class="status-text">Collapsed</span>' +
     '</div>' +
     '<div class="layout-img">' +
-    '<img class="img-fliud" src="assets/backend/images/theme/layout-01.png" alt="layout">' +
+    '<img class="img-fliud" src="assets/img/theme/layout-01.png" alt="layout">' +
     '</div>' +
     '</div>' +
     '</div>' +
@@ -1111,7 +1112,7 @@ $(document).ready(function() {
     '<span class="status-text">Vertical</span>' +
     '</div>' +
     '<div class="layout-img">' +
-    '<img class="img-fliud" src="assets/backend/images/theme/layout-03.png" alt="layout">' +
+    '<img class="img-fliud" src="assets/img/theme/layout-03.png" alt="layout">' +
     '</div>' +
     '</div>' +
     '</div>' +
@@ -1125,7 +1126,7 @@ $(document).ready(function() {
     '<span class="status-text">Horizontal</span>' +
     '</div>' +
     '<div class="layout-img">' +
-    '<img class="img-fliud" src="assets/backend/images/theme/layout-01.png" alt="layout">' +
+    '<img class="img-fliud" src="assets/img/theme/layout-01.png" alt="layout">' +
     '</div>' +
     '</div>' +
     '</div>' +
@@ -1139,7 +1140,7 @@ $(document).ready(function() {
     '<span class="status-text">Collapsed</span>' +
     '</div>' +
     '<div class="layout-img">' +
-    '<img class="img-fliud" src="assets/backend/images/theme/layout-01.png" alt="layout">' +
+    '<img class="img-fliud" src="assets/img/theme/layout-01.png" alt="layout">' +
     '</div>' +
     '</div>' +
     '</div>' +
@@ -1153,7 +1154,7 @@ $(document).ready(function() {
     '<span class="status-text">Modern</span>' +
     '</div>' +
     '<div class="layout-img">' +
-    '<img class="img-fliud" src="assets/backend/images/theme/layout-04.png" alt="layout">' +
+    '<img class="img-fliud" src="assets/img/theme/layout-04.png" alt="layout">' +
     '</div>' +
     '</div>' +
     '</div>' +
@@ -1167,7 +1168,7 @@ $(document).ready(function() {
     '<span class="status-text">Boxed</span>' +
     '</div>' +
     '<div class="layout-img">' +
-    '<img class="img-fliud" src="assets/backend/images/theme/layout-03.png" alt="layout">' +
+    '<img class="img-fliud" src="assets/img/theme/layout-03.png" alt="layout">' +
     '</div>' +
     '</div>' +
     '</div>' +
@@ -1961,6 +1962,8 @@ $(document).ready(function() {
         item.val(Math.max(newValue, 0));
     }
 
+
+
     //common Sidebar Toggle Fun
     if ($('.popup-toggle').length > 0) {
         $(".popup-toggle").click(function() {
@@ -2010,90 +2013,6 @@ $(document).ready(function() {
         });
     });
     /* card with close button */
-
-    // View all Show hide One
-    if ($('.more-menu').length > 0) {
-        $(".more-menu").hide();
-        $(".viewall-button").on("click", function() {
-            $(this).text($(this).text() === "Less" ? "Show More" : "Less");
-            $(".more-menu").slideToggle(900);
-        });
-    }
-
-    if ($('.more-menu-2').length > 0) {
-        $(".more-menu-2").hide();
-        $(".viewall-button-2").on("click", function() {
-            $(this).text($(this).text() === "Less" ? "Show More" : "Less");
-            $(".more-menu-2").slideToggle(900);
-        });
-    }
-
-    if ($('.more-menu-3').length > 0) {
-        $(".more-menu-3").hide();
-        $(".viewall-button-3").on("click", function() {
-            $(this).text($(this).text() === "Less" ? "Show More" : "Less");
-            $(".more-menu-3").slideToggle(900);
-        });
-    }
-
-    //Channel Logo Slider
-    if ($('.channels-slider').length > 0) {
-        $('.channels-slider').owlCarousel({
-            loop: true,
-            margin: 24,
-            dots: false,
-            nav: true,
-            smartSpeed: 2000,
-            navContainer: '.custom-nav',
-            navText: [
-                '<i class="ti ti-arrow-narrow-left"></i>',
-                '<i class="ti ti-arrow-narrow-right"></i>'
-            ],
-            responsive: {
-                0: {
-                    items: 3
-                },
-                768: {
-                    items: 8
-                },
-                1300: {
-                    items: 8
-                }
-            }
-        })
-    }
-
-    //Social Gallery Slider
-    if ($('.social-gallery-slider').length > 0) {
-        $('.social-gallery-slider').owlCarousel({
-            loop: true,
-            margin: 8,
-            dots: false,
-            nav: false,
-            smartSpeed: 2000,
-            responsive: {
-                0: {
-                    items: 2
-                },
-                768: {
-                    items: 3
-                },
-                1300: {
-                    items: 4
-                }
-            }
-        })
-    }
-
-    // Kanban Drag
-
-    if ($('.kanban-drag-wrap').length > 0) {
-        $(".kanban-drag-wrap").sortable({
-            connectWith: ".kanban-drag-wrap",
-            handle: ".kanban-card",
-            placeholder: "drag-placeholder"
-        });
-    }
 
 
 });
