@@ -1,0 +1,1273 @@
+2025-11-23 00:53:19.748 +06:00 [INF] ✅ Application started successfully at "2025-11-22T18:53:19.7385019Z"
+2025-11-23 00:53:19.872 +06:00 [INF] User profile is available. Using 'C:\Users\azizu\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-23 00:53:20.008 +06:00 [INF] Creating key {50d7191d-79dc-42f7-9c94-4f1d098156bf} with creation date 2025-11-22 18:53:20Z, activation date 2025-11-25 16:13:39Z, and expiration date 2026-02-20 18:53:19Z.
+2025-11-23 00:53:20.032 +06:00 [INF] Writing data to file 'C:\Users\azizu\AppData\Local\ASP.NET\DataProtection-Keys\key-50d7191d-79dc-42f7-9c94-4f1d098156bf.xml'.
+2025-11-23 00:53:20.337 +06:00 [INF] Now listening on: http://localhost:5025
+2025-11-23 00:53:20.499 +06:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-23 00:53:20.506 +06:00 [INF] Hosting environment: Development
+2025-11-23 00:53:20.509 +06:00 [INF] Content root path: E:\asp\Hospital\Hospital.WebUI
+2025-11-23 00:53:24.278 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/ - null null
+2025-11-23 00:53:24.682 +06:00 [WRN] Failed to determine the https port for redirect.
+2025-11-23 00:53:24.837 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.AccountController.Login (Hospital.WebUI)'
+2025-11-23 00:53:24.961 +06:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller Hospital.WebUI.Controllers.AccountController (Hospital.WebUI).
+2025-11-23 00:53:26.770 +06:00 [INF] Executing ViewResult, running view Login.
+2025-11-23 00:53:26.995 +06:00 [INF] Executed ViewResult - view Login executed in 237.0694ms.
+2025-11-23 00:53:27.001 +06:00 [INF] Executed action Hospital.WebUI.Controllers.AccountController.Login (Hospital.WebUI) in 2029.3941ms
+2025-11-23 00:53:27.004 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.AccountController.Login (Hospital.WebUI)'
+2025-11-23 00:53:27.091 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/ - 200 null text/html; charset=utf-8 2829.6071ms
+2025-11-23 00:53:27.218 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/jquery-validation/dist/jquery.validate.min.js - null null
+2025-11-23 00:53:27.155 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/fontawesome/css/all.min.css - null null
+2025-11-23 00:53:27.324 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/fontawesome/css/fontawesome.min.css - null null
+2025-11-23 00:53:27.324 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/css/site.css - null null
+2025-11-23 00:53:27.332 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js - null null
+2025-11-23 00:53:27.495 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_vs/browserLink - null null
+2025-11-23 00:53:27.533 +06:00 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\css\site.css'
+2025-11-23 00:53:27.537 +06:00 [INF] Sending file. Request path: '/lib/jquery-validation/dist/jquery.validate.min.js'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\lib\jquery-validation\dist\jquery.validate.min.js'
+2025-11-23 00:53:28.112 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/css/site.css - 200 667 text/css 788.1324ms
+2025-11-23 00:53:28.139 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/jquery-validation/dist/jquery.validate.min.js - 200 25308 text/javascript 921.8697ms
+2025-11-23 00:53:28.147 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-23 00:53:28.181 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/js/site.js - null null
+2025-11-23 00:53:28.183 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/logo.png - null null
+2025-11-23 00:53:28.187 +06:00 [INF] Sending file. Request path: '/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js'
+2025-11-23 00:53:28.199 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 51.5475ms
+2025-11-23 00:53:28.234 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js - 200 5824 text/javascript 901.9783ms
+2025-11-23 00:53:28.293 +06:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\js\site.js'
+2025-11-23 00:53:28.309 +06:00 [INF] Sending file. Request path: '/lib/fontawesome/css/fontawesome.min.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\lib\fontawesome\css\fontawesome.min.css'
+2025-11-23 00:53:28.316 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/fontawesome/webfonts/fa-solid-900.woff2 - null null
+2025-11-23 00:53:28.317 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/icons/mail.svg - null null
+2025-11-23 00:53:28.322 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/js/site.js - 200 231 text/javascript 141.665ms
+2025-11-23 00:53:28.326 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/fontawesome/css/fontawesome.min.css - 200 98612 text/css 1001.7863ms
+2025-11-23 00:53:28.464 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/logo-white.png - null null
+2025-11-23 00:53:28.409 +06:00 [INF] Sending file. Request path: '/img/icons/mail.svg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\icons\mail.svg'
+2025-11-23 00:53:28.466 +06:00 [INF] Sending file. Request path: '/lib/fontawesome/css/all.min.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\lib\fontawesome\css\all.min.css'
+2025-11-23 00:53:28.522 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/fontawesome/css/all.min.css - 200 126138 text/css 1374.63ms
+2025-11-23 00:53:28.500 +06:00 [INF] Sending file. Request path: '/lib/fontawesome/webfonts/fa-solid-900.woff2'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\lib\fontawesome\webfonts\fa-solid-900.woff2'
+2025-11-23 00:53:28.516 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/icons/mail.svg - 200 497 image/svg+xml 198.7159ms
+2025-11-23 00:53:28.496 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_vs/browserLink - 200 null text/javascript; charset=UTF-8 1001.1562ms
+2025-11-23 00:53:28.541 +06:00 [INF] Sending file. Request path: '/img/logo-white.png'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\logo-white.png'
+2025-11-23 00:53:28.550 +06:00 [INF] Sending file. Request path: '/img/logo.png'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\logo.png'
+2025-11-23 00:53:28.562 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/fontawesome/webfonts/fa-solid-900.woff2 - 200 157192 font/woff2 246.0033ms
+2025-11-23 00:53:30.653 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-07.jpg - null null
+2025-11-23 00:53:31.794 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-02.jpg - null null
+2025-11-23 00:53:31.798 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/logo-white.png - 200 20096 image/png 3337.6114ms
+2025-11-23 00:53:31.810 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/logo.png - 200 251587 image/png 3627.0037ms
+2025-11-23 00:53:31.830 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/favicon.png - null null
+2025-11-23 00:53:31.896 +06:00 [INF] Sending file. Request path: '//img/theme/theme-img-07.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\theme\theme-img-07.jpg'
+2025-11-23 00:53:31.898 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-03.jpg - null null
+2025-11-23 00:53:31.968 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-01.jpg - null null
+2025-11-23 00:53:31.992 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-07.jpg - 200 57004 image/jpeg 1339.4232ms
+2025-11-23 00:53:32.016 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-05.jpg - null null
+2025-11-23 00:53:32.029 +06:00 [INF] Sending file. Request path: '//img/theme/theme-img-03.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\theme\theme-img-03.jpg'
+2025-11-23 00:53:32.038 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-06.jpg - null null
+2025-11-23 00:53:32.045 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-03.jpg - 200 64477 image/jpeg 147.1472ms
+2025-11-23 00:53:32.052 +06:00 [INF] Sending file. Request path: '//img/theme/theme-img-06.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\theme\theme-img-06.jpg'
+2025-11-23 00:53:32.053 +06:00 [INF] Request starting HTTP/1.1 POST http://localhost:5025/ - application/x-www-form-urlencoded 251
+2025-11-23 00:53:32.061 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-04.jpg - null null
+2025-11-23 00:53:32.062 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-06.jpg - 499 58059 image/jpeg 24.8676ms
+2025-11-23 00:53:32.080 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.AccountController.Login (Hospital.WebUI)'
+2025-11-23 00:53:32.083 +06:00 [INF] Sending file. Request path: '//img/theme/theme-img-04.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\theme\theme-img-04.jpg'
+2025-11-23 00:53:32.066 +06:00 [INF] Sending file. Request path: '//img/theme/theme-img-05.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\theme\theme-img-05.jpg'
+2025-11-23 00:53:32.096 +06:00 [INF] Sending file. Request path: '//img/theme/theme-img-02.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\theme\theme-img-02.jpg'
+2025-11-23 00:53:32.099 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-04.jpg - 499 60731 image/jpeg 38.2921ms
+2025-11-23 00:53:32.103 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-05.jpg - 200 64178 image/jpeg 86.8677ms
+2025-11-23 00:53:32.132 +06:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Hospital.Application.DTOs.LoginDto) on controller Hospital.WebUI.Controllers.AccountController (Hospital.WebUI).
+2025-11-23 00:53:32.147 +06:00 [INF] Sending file. Request path: '/img/favicon.png'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\favicon.png'
+2025-11-23 00:53:32.106 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-02.jpg - 200 76370 image/jpeg 311.2514ms
+2025-11-23 00:53:32.195 +06:00 [INF] Sending file. Request path: '//img/theme/theme-img-01.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\theme\theme-img-01.jpg'
+2025-11-23 00:53:32.206 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/favicon.png - 200 157212 image/png 376.1558ms
+2025-11-23 00:53:32.219 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-01.jpg - 200 67327 image/jpeg 250.805ms
+2025-11-23 00:53:38.045 +06:00 [INF] Executed DbCommand (963ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[BloodGroup], [a].[City], [a].[ConcurrencyStamp], [a].[Designation], [a].[Dob], [a].[Email], [a].[EmailConfirmed], [a].[FacebookUrl], [a].[FirstName], [a].[HospitalName], [a].[HospitalTypeId], [a].[InstagramUrl], [a].[IsAdminDefault], [a].[IsSuperAdminDefault], [a].[Language], [a].[LastName], [a].[LinkedInUrl], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Qualification], [a].[RegionCode], [a].[SecurityStamp], [a].[Status], [a].[TenantId], [a].[ThemeMode], [a].[TwitterUrl], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2025-11-23 00:53:38.362 +06:00 [INF] Executed DbCommand (9ms) [Parameters=[@__normalizedUserName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[BloodGroup], [a].[City], [a].[ConcurrencyStamp], [a].[Designation], [a].[Dob], [a].[Email], [a].[EmailConfirmed], [a].[FacebookUrl], [a].[FirstName], [a].[HospitalName], [a].[HospitalTypeId], [a].[InstagramUrl], [a].[IsAdminDefault], [a].[IsSuperAdminDefault], [a].[Language], [a].[LastName], [a].[LinkedInUrl], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Qualification], [a].[RegionCode], [a].[SecurityStamp], [a].[Status], [a].[TenantId], [a].[ThemeMode], [a].[TwitterUrl], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @__normalizedUserName_0
+2025-11-23 00:53:38.803 +06:00 [INF] Executed DbCommand (56ms) [Parameters=[@__user_Id_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[Id], [a].[ClaimType], [a].[ClaimValue], [a].[UserId]
+FROM [AspNetUserClaims] AS [a]
+WHERE [a].[UserId] = @__user_Id_0
+2025-11-23 00:53:38.849 +06:00 [INF] Executed DbCommand (16ms) [Parameters=[@__userId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2025-11-23 00:53:38.878 +06:00 [INF] Executed DbCommand (5ms) [Parameters=[@__normalizedName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedName_0
+2025-11-23 00:53:38.919 +06:00 [INF] Executed DbCommand (7ms) [Parameters=[@__role_Id_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[ClaimType], [a].[ClaimValue]
+FROM [AspNetRoleClaims] AS [a]
+WHERE [a].[RoleId] = @__role_Id_0
+2025-11-23 00:53:38.938 +06:00 [INF] AuthenticationScheme: Identity.Application signed in.
+2025-11-23 00:53:38.950 +06:00 [INF] Executing RedirectResult, redirecting to /Dashboard/Index.
+2025-11-23 00:53:38.957 +06:00 [INF] Executed action Hospital.WebUI.Controllers.AccountController.Login (Hospital.WebUI) in 6757.7244ms
+2025-11-23 00:53:38.960 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.AccountController.Login (Hospital.WebUI)'
+2025-11-23 00:53:38.992 +06:00 [INF] Request finished HTTP/1.1 POST http://localhost:5025/ - 302 0 null 6938.5932ms
+2025-11-23 00:53:39.000 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/L0Rhc2hib2FyZC9JbmRleA== - null null
+2025-11-23 00:53:39.060 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.DashboardController.Index (Hospital.WebUI)'
+2025-11-23 00:53:39.064 +06:00 [INF] Route matched with {action = "Index", controller = "Dashboard"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller Hospital.WebUI.Controllers.DashboardController (Hospital.WebUI).
+2025-11-23 00:53:39.139 +06:00 [INF] Executing ViewResult, running view Index.
+2025-11-23 00:53:39.230 +06:00 [INF] Executed ViewResult - view Index executed in 91.8451ms.
+2025-11-23 00:53:39.233 +06:00 [INF] Executed action Hospital.WebUI.Controllers.DashboardController.Index (Hospital.WebUI) in 155.6973ms
+2025-11-23 00:53:39.236 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.DashboardController.Index (Hospital.WebUI)'
+2025-11-23 00:53:39.239 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/Dashboard/Index - 200 null text/html; charset=utf-8 239.8946ms
+2025-11-23 00:53:39.330 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/ag-grid/ag-grid.css - null null
+2025-11-23 00:53:39.450 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/css/bootstrap-datetimepicker.min.css - null null
+2025-11-23 00:53:39.343 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_vs/browserLink - null null
+2025-11-23 00:53:39.331 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/ag-grid/ag-theme-alpine.css - null null
+2025-11-23 00:53:39.603 +06:00 [INF] Sending file. Request path: '/css/bootstrap-datetimepicker.min.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\css\bootstrap-datetimepicker.min.css'
+2025-11-23 00:53:39.638 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/css/bootstrap-datetimepicker.min.css - 499 9491 text/css 193.838ms
+2025-11-23 00:53:39.489 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/css/animate.css - null null
+2025-11-23 00:53:39.627 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_vs/browserLink - 200 null text/javascript; charset=UTF-8 284.0173ms
+2025-11-23 00:53:39.390 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-23 00:53:39.675 +06:00 [INF] Sending file. Request path: '/lib/ag-grid/ag-grid.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\lib\ag-grid\ag-grid.css'
+2025-11-23 00:53:39.706 +06:00 [INF] Sending file. Request path: '/css/animate.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\css\animate.css'
+2025-11-23 00:53:39.707 +06:00 [INF] Sending file. Request path: '/lib/ag-grid/ag-theme-alpine.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\lib\ag-grid\ag-theme-alpine.css'
+2025-11-23 00:53:39.713 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/icons/log-out.svg - null null
+2025-11-23 00:53:39.713 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/profiles/avatar-13.jpg - null null
+2025-11-23 00:53:39.721 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/profiles/avatar-06.jpg - null null
+2025-11-23 00:53:39.727 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 336.7472ms
+2025-11-23 00:53:39.749 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/ag-grid/ag-grid.css - 200 218079 text/css 431.5554ms
+2025-11-23 00:53:39.761 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/css/animate.css - 499 26550 text/css 298.6356ms
+2025-11-23 00:53:39.764 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/ag-grid/ag-theme-alpine.css - 200 41208 text/css 433.261ms
+2025-11-23 00:53:39.826 +06:00 [INF] Sending file. Request path: '/img/profiles/avatar-13.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\profiles\avatar-13.jpg'
+2025-11-23 00:53:39.828 +06:00 [INF] Sending file. Request path: '/img/icons/log-out.svg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\icons\log-out.svg'
+2025-11-23 00:53:39.877 +06:00 [INF] Sending file. Request path: '/img/profiles/avatar-06.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\profiles\avatar-06.jpg'
+2025-11-23 00:53:39.894 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/profiles/avator1.jpg - null null
+2025-11-23 00:53:39.905 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/profiles/avatar-17.jpg - null null
+2025-11-23 00:53:39.924 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/profiles/avatar-01.jpg - null null
+2025-11-23 00:53:39.927 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/profiles/avatar-13.jpg - 200 38335 image/jpeg 213.5855ms
+2025-11-23 00:53:39.930 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/icons/log-out.svg - 200 918 image/svg+xml 217.0332ms
+2025-11-23 00:53:39.933 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/profiles/avatar-06.jpg - 200 48315 image/jpeg 211.9094ms
+2025-11-23 00:53:40.005 +06:00 [INF] Sending file. Request path: '/img/profiles/avator1.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\profiles\avator1.jpg'
+2025-11-23 00:53:40.013 +06:00 [INF] Sending file. Request path: '/img/profiles/avatar-17.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\profiles\avatar-17.jpg'
+2025-11-23 00:53:40.030 +06:00 [INF] Sending file. Request path: '/img/profiles/avatar-01.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\profiles\avatar-01.jpg'
+2025-11-23 00:53:40.035 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/logo-small.png - null null
+2025-11-23 00:53:40.057 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/profiles/avatar-03.jpg - null null
+2025-11-23 00:53:40.074 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/profiles/avatar-02.jpg - null null
+2025-11-23 00:53:40.082 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/profiles/avator1.jpg - 200 30035 image/jpeg 187.5731ms
+2025-11-23 00:53:40.084 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/profiles/avatar-17.jpg - 200 31313 image/jpeg 178.6829ms
+2025-11-23 00:53:40.089 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/profiles/avatar-01.jpg - 200 7857 image/jpeg 165.1607ms
+2025-11-23 00:53:40.113 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/profiles/avatar-10.jpg - null null
+2025-11-23 00:53:40.125 +06:00 [INF] Sending file. Request path: '/img/profiles/avatar-03.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\profiles\avatar-03.jpg'
+2025-11-23 00:53:40.141 +06:00 [INF] Sending file. Request path: '/img/logo-small.png'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\logo-small.png'
+2025-11-23 00:53:40.147 +06:00 [INF] Sending file. Request path: '/img/profiles/avatar-02.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\profiles\avatar-02.jpg'
+2025-11-23 00:53:40.163 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/profiles/avatar-03.jpg - 200 40478 image/jpeg 106.3251ms
+2025-11-23 00:53:40.166 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/logo-small.png - 200 157212 image/png 130.4357ms
+2025-11-23 00:53:40.173 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/profiles/avatar-02.jpg - 200 48315 image/jpeg 99.1976ms
+2025-11-23 00:53:40.187 +06:00 [INF] Sending file. Request path: '/img/profiles/avatar-10.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\profiles\avatar-10.jpg'
+2025-11-23 00:53:40.231 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/profiles/avatar-10.jpg - 200 24503 image/jpeg 118.2748ms
+2025-11-23 00:53:41.631 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/ag-grid/ag-grid-community.min.js - null null
+2025-11-23 00:53:42.852 +06:00 [INF] Sending file. Request path: '/lib/ag-grid/ag-grid-community.min.js'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\lib\ag-grid\ag-grid-community.min.js'
+2025-11-23 00:53:42.857 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/ag-grid/ag-grid-community.min.js - 200 4358976 text/javascript 1225.6038ms
+2025-11-23 00:53:43.045 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/images/favicon.png - null null
+2025-11-23 00:53:43.814 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 00:53:43.826 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 00:53:43.845 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 00:53:43.866 +06:00 [INF] Executed ViewResult - view Error executed in 21.7858ms.
+2025-11-23 00:53:43.877 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 45.868ms
+2025-11-23 00:53:43.880 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 00:53:43.889 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/images/favicon.png - 404 27984 text/html; charset=utf-8 843.9933ms
+2025-11-23 00:53:43.925 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/images/favicon.png, Response status code: 404
+2025-11-23 00:53:44.059 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-01.jpg - null null
+2025-11-23 00:53:44.059 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-02.jpg - null null
+2025-11-23 00:53:44.059 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-03.jpg - null null
+2025-11-23 00:53:44.059 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-07.jpg - null null
+2025-11-23 00:53:44.097 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-05.jpg - null null
+2025-11-23 00:53:44.109 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-06.jpg - null null
+2025-11-23 00:53:44.120 +06:00 [INF] Sending file. Request path: '//img/theme/theme-img-03.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\theme\theme-img-03.jpg'
+2025-11-23 00:53:44.129 +06:00 [INF] Sending file. Request path: '//img/theme/theme-img-07.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\theme\theme-img-07.jpg'
+2025-11-23 00:53:44.137 +06:00 [INF] Sending file. Request path: '//img/theme/theme-img-05.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\theme\theme-img-05.jpg'
+2025-11-23 00:53:44.144 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-03.jpg - 200 64477 image/jpeg 85.1658ms
+2025-11-23 00:53:44.147 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-07.jpg - 200 57004 image/jpeg 87.4729ms
+2025-11-23 00:53:44.150 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-05.jpg - 200 64178 image/jpeg 53.2527ms
+2025-11-23 00:53:44.158 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-04.jpg - null null
+2025-11-23 00:53:44.165 +06:00 [INF] Sending file. Request path: '//img/theme/theme-img-01.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\theme\theme-img-01.jpg'
+2025-11-23 00:53:44.176 +06:00 [INF] Sending file. Request path: '//img/theme/theme-img-02.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\theme\theme-img-02.jpg'
+2025-11-23 00:53:44.180 +06:00 [INF] Sending file. Request path: '//img/theme/theme-img-06.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\theme\theme-img-06.jpg'
+2025-11-23 00:53:44.190 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-01.jpg - 200 67327 image/jpeg 131.9439ms
+2025-11-23 00:53:44.193 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-02.jpg - 200 76370 image/jpeg 133.5596ms
+2025-11-23 00:53:44.195 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-06.jpg - 200 58059 image/jpeg 86.6831ms
+2025-11-23 00:53:44.212 +06:00 [INF] Sending file. Request path: '//img/theme/theme-img-04.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\theme\theme-img-04.jpg'
+2025-11-23 00:53:44.225 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-04.jpg - 200 60731 image/jpeg 66.7577ms
+2025-11-23 00:53:47.498 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/css/bootstrap.min.css.map - null null
+2025-11-23 00:53:47.504 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/css/style.css.map - null null
+2025-11-23 00:53:47.698 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/css/bootstrap.css.map - null null
+2025-11-23 00:53:47.842 +06:00 [INF] The file /lib/bootstrap/dist/css/bootstrap.css.map was not modified
+2025-11-23 00:53:48.022 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 00:53:48.022 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 00:53:48.023 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/css/bootstrap.css.map - 304 null text/plain 325.5057ms
+2025-11-23 00:53:48.026 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 00:53:48.028 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 00:53:48.039 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 00:53:48.042 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 00:53:48.045 +06:00 [INF] Executed ViewResult - view Error executed in 6.8208ms.
+2025-11-23 00:53:48.048 +06:00 [INF] Executed ViewResult - view Error executed in 6.7517ms.
+2025-11-23 00:53:48.048 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 10.0867ms
+2025-11-23 00:53:48.053 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 11.0458ms
+2025-11-23 00:53:48.055 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 00:53:48.058 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 00:53:48.061 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/css/bootstrap.min.css.map - 404 27984 text/html; charset=utf-8 562.9306ms
+2025-11-23 00:53:48.066 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/css/style.css.map - 404 27984 text/html; charset=utf-8 562.6844ms
+2025-11-23 00:53:48.098 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/css/bootstrap.min.css.map, Response status code: 404
+2025-11-23 00:53:48.115 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/css/style.css.map, Response status code: 404
+2025-11-23 00:53:59.363 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/L1JvbGUvSW5kZXg= - null null
+2025-11-23 00:53:59.372 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI)'
+2025-11-23 00:53:59.376 +06:00 [INF] Route matched with {action = "Index", controller = "Role"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller Hospital.WebUI.Controllers.RoleController (Hospital.WebUI).
+2025-11-23 00:53:59.381 +06:00 [INF] Executing ViewResult, running view Index.
+2025-11-23 00:53:59.397 +06:00 [INF] Executed ViewResult - view Index executed in 16.4907ms.
+2025-11-23 00:53:59.399 +06:00 [INF] Executed action Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI) in 19.6482ms
+2025-11-23 00:53:59.401 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI)'
+2025-11-23 00:53:59.405 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/Role/Index - 200 null text/html; charset=utf-8 42.1708ms
+2025-11-23 00:53:59.542 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_vs/browserLink - null null
+2025-11-23 00:53:59.543 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-23 00:53:59.643 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 99.8854ms
+2025-11-23 00:53:59.545 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/icons/excel.svg - null null
+2025-11-23 00:53:59.544 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/icons/pdf.svg - null null
+2025-11-23 00:53:59.761 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_vs/browserLink - 200 null text/javascript; charset=UTF-8 218.6653ms
+2025-11-23 00:53:59.764 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/fonts/Feather.ttf?sdxovp - null null
+2025-11-23 00:53:59.820 +06:00 [INF] Sending file. Request path: '/img/icons/excel.svg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\icons\excel.svg'
+2025-11-23 00:53:59.827 +06:00 [INF] Sending file. Request path: '/img/icons/pdf.svg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\icons\pdf.svg'
+2025-11-23 00:54:00.160 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 00:54:00.162 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/icons/excel.svg - 200 25278 image/svg+xml 617.1718ms
+2025-11-23 00:54:00.172 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/icons/pdf.svg - 200 23121 image/svg+xml 627.8024ms
+2025-11-23 00:54:00.173 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 00:54:00.191 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 00:54:00.193 +06:00 [INF] Executed ViewResult - view Error executed in 2.7575ms.
+2025-11-23 00:54:00.196 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 5.3397ms
+2025-11-23 00:54:00.199 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 00:54:00.207 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/fonts/Feather.ttf?sdxovp - 404 27984 text/html; charset=utf-8 443.0639ms
+2025-11-23 00:54:00.231 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/fonts/Feather.woff?sdxovp - null null
+2025-11-23 00:54:00.257 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/fonts/Feather.ttf, Response status code: 404
+2025-11-23 00:54:00.593 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 00:54:00.596 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 00:54:00.600 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 00:54:00.606 +06:00 [INF] Executed ViewResult - view Error executed in 6.0098ms.
+2025-11-23 00:54:00.611 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 11.7747ms
+2025-11-23 00:54:00.613 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 00:54:00.615 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/fonts/Feather.woff?sdxovp - 404 27984 text/html; charset=utf-8 384.7159ms
+2025-11-23 00:54:00.630 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/fonts/Feather.woff, Response status code: 404
+2025-11-23 00:54:02.108 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/installHook.js.map - null null
+2025-11-23 00:54:02.497 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 00:54:02.507 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 00:54:02.511 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 00:54:02.514 +06:00 [INF] Executed ViewResult - view Error executed in 3.139ms.
+2025-11-23 00:54:02.518 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 7.7246ms
+2025-11-23 00:54:02.522 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 00:54:02.525 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/installHook.js.map - 404 27984 text/html; charset=utf-8 416.9483ms
+2025-11-23 00:54:02.536 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/installHook.js.map, Response status code: 404
+2025-11-23 00:57:55.704 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/L1JvbGUvSW5kZXg= - null null
+2025-11-23 00:57:55.723 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI)'
+2025-11-23 00:57:55.726 +06:00 [INF] Route matched with {action = "Index", controller = "Role"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller Hospital.WebUI.Controllers.RoleController (Hospital.WebUI).
+2025-11-23 00:57:55.731 +06:00 [INF] Executing ViewResult, running view Index.
+2025-11-23 00:57:55.761 +06:00 [INF] Executed ViewResult - view Index executed in 31.8859ms.
+2025-11-23 00:57:55.763 +06:00 [INF] Executed action Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI) in 34.113ms
+2025-11-23 00:57:55.765 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI)'
+2025-11-23 00:57:55.768 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/Role/Index - 200 null text/html; charset=utf-8 63.4259ms
+2025-11-23 00:57:55.918 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-23 00:57:55.923 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 5.0171ms
+2025-11-23 00:57:55.956 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_vs/browserLink - null null
+2025-11-23 00:57:55.985 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_vs/browserLink - 200 null text/javascript; charset=UTF-8 29.5304ms
+2025-11-23 00:57:56.620 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/fonts/Feather.ttf?sdxovp - null null
+2025-11-23 00:57:56.779 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 00:57:56.782 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 00:57:56.786 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 00:57:56.792 +06:00 [INF] Executed ViewResult - view Error executed in 6.6875ms.
+2025-11-23 00:57:56.794 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 8.819ms
+2025-11-23 00:57:56.796 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 00:57:56.798 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/fonts/Feather.ttf?sdxovp - 404 27628 text/html; charset=utf-8 178.6764ms
+2025-11-23 00:57:56.810 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/fonts/Feather.ttf, Response status code: 404
+2025-11-23 00:57:56.826 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/fonts/Feather.woff?sdxovp - null null
+2025-11-23 00:57:56.946 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 00:57:56.947 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 00:57:56.952 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 00:57:56.957 +06:00 [INF] Executed ViewResult - view Error executed in 5.2437ms.
+2025-11-23 00:57:56.960 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 8.1742ms
+2025-11-23 00:57:56.962 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 00:57:56.964 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/fonts/Feather.woff?sdxovp - 404 27628 text/html; charset=utf-8 138.4586ms
+2025-11-23 00:57:56.970 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/fonts/Feather.woff, Response status code: 404
+2025-11-23 00:57:58.332 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/favicon.png - null null
+2025-11-23 00:57:58.495 +06:00 [INF] Sending file. Request path: '/img/favicon.png'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\favicon.png'
+2025-11-23 00:57:58.504 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/favicon.png - 200 157212 image/png 171.9023ms
+2025-11-23 00:58:27.667 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/installHook.js.map - null null
+2025-11-23 00:58:27.893 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 00:58:27.894 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 00:58:27.897 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 00:58:27.899 +06:00 [INF] Executed ViewResult - view Error executed in 2.1597ms.
+2025-11-23 00:58:27.901 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 4.4263ms
+2025-11-23 00:58:27.905 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 00:58:27.907 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/installHook.js.map - 404 27628 text/html; charset=utf-8 240.3661ms
+2025-11-23 00:58:27.915 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/installHook.js.map, Response status code: 404
+2025-11-23 00:58:28.601 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/js/bootstrap.js.map - null null
+2025-11-23 00:58:28.642 +06:00 [INF] The file /lib/bootstrap/dist/js/bootstrap.js.map was not modified
+2025-11-23 00:58:28.644 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/js/bootstrap.js.map - 304 null text/plain 42.4777ms
+2025-11-23 01:00:45.701 +06:00 [INF] ✅ Application started successfully at "2025-11-22T19:00:45.6906630Z"
+2025-11-23 01:00:45.795 +06:00 [INF] User profile is available. Using 'C:\Users\azizu\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-23 01:00:46.035 +06:00 [INF] Now listening on: http://localhost:5025
+2025-11-23 01:00:46.106 +06:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-23 01:00:46.108 +06:00 [INF] Hosting environment: Development
+2025-11-23 01:00:46.110 +06:00 [INF] Content root path: E:\asp\Hospital\Hospital.WebUI
+2025-11-23 01:00:47.441 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/ - null null
+2025-11-23 01:00:47.628 +06:00 [WRN] Failed to determine the https port for redirect.
+2025-11-23 01:00:48.947 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.AccountController.Login (Hospital.WebUI)'
+2025-11-23 01:00:48.968 +06:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller Hospital.WebUI.Controllers.AccountController (Hospital.WebUI).
+2025-11-23 01:00:48.994 +06:00 [INF] Executing RedirectResult, redirecting to /Dashboard/Index.
+2025-11-23 01:00:49.002 +06:00 [INF] Executed action Hospital.WebUI.Controllers.AccountController.Login (Hospital.WebUI) in 26.2807ms
+2025-11-23 01:00:49.006 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.AccountController.Login (Hospital.WebUI)'
+2025-11-23 01:00:49.022 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/ - 302 0 null 1595.9956ms
+2025-11-23 01:00:49.033 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/L0Rhc2hib2FyZC9JbmRleA== - null null
+2025-11-23 01:00:49.073 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.DashboardController.Index (Hospital.WebUI)'
+2025-11-23 01:00:49.078 +06:00 [INF] Route matched with {action = "Index", controller = "Dashboard"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller Hospital.WebUI.Controllers.DashboardController (Hospital.WebUI).
+2025-11-23 01:00:49.151 +06:00 [INF] Executing ViewResult, running view Index.
+2025-11-23 01:00:49.287 +06:00 [INF] Executed ViewResult - view Index executed in 147.0246ms.
+2025-11-23 01:00:49.290 +06:00 [INF] Executed action Hospital.WebUI.Controllers.DashboardController.Index (Hospital.WebUI) in 205.6866ms
+2025-11-23 01:00:49.292 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.DashboardController.Index (Hospital.WebUI)'
+2025-11-23 01:00:49.327 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/Dashboard/Index - 200 null text/html; charset=utf-8 293.9119ms
+2025-11-23 01:00:49.470 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/fontawesome/css/all.min.css - null null
+2025-11-23 01:00:49.471 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/css/bootstrap-datetimepicker.min.css - null null
+2025-11-23 01:00:49.472 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/css/animate.css - null null
+2025-11-23 01:00:49.472 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/css/feather.css - null null
+2025-11-23 01:00:49.472 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/fontawesome/css/fontawesome.min.css - null null
+2025-11-23 01:00:49.641 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/bootstrap-tagsinput/bootstrap-tagsinput.css - null null
+2025-11-23 01:00:49.677 +06:00 [INF] Sending file. Request path: '/css/animate.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\css\animate.css'
+2025-11-23 01:00:49.677 +06:00 [INF] Sending file. Request path: '/css/bootstrap-datetimepicker.min.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\css\bootstrap-datetimepicker.min.css'
+2025-11-23 01:00:49.677 +06:00 [INF] Sending file. Request path: '/css/feather.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\css\feather.css'
+2025-11-23 01:00:49.690 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/css/animate.css - 200 26550 text/css 218.2254ms
+2025-11-23 01:00:49.691 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/css/bootstrap-datetimepicker.min.css - 200 9491 text/css 220.2129ms
+2025-11-23 01:00:49.706 +06:00 [INF] Sending file. Request path: '/lib/bootstrap-tagsinput/bootstrap-tagsinput.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\lib\bootstrap-tagsinput\bootstrap-tagsinput.css'
+2025-11-23 01:00:49.693 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/css/feather.css - 200 15572 text/css 221.3249ms
+2025-11-23 01:00:49.782 +06:00 [INF] Sending file. Request path: '/lib/fontawesome/css/all.min.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\lib\fontawesome\css\all.min.css'
+2025-11-23 01:00:49.832 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/select2/css/select2.min.css - null null
+2025-11-23 01:00:49.844 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/bootstrap-tagsinput/bootstrap-tagsinput.css - 200 1453 text/css 203.0812ms
+2025-11-23 01:00:49.860 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/css/site.css - null null
+2025-11-23 01:00:49.866 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/fontawesome/css/all.min.css - 200 126138 text/css 396.2144ms
+2025-11-23 01:00:49.878 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/ag-grid/ag-grid.css - null null
+2025-11-23 01:00:49.895 +06:00 [INF] Sending file. Request path: '/lib/select2/css/select2.min.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\lib\select2\css\select2.min.css'
+2025-11-23 01:00:49.905 +06:00 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\css\site.css'
+2025-11-23 01:00:49.911 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/ag-grid/ag-theme-alpine.css - null null
+2025-11-23 01:00:49.921 +06:00 [INF] Sending file. Request path: '/lib/fontawesome/css/fontawesome.min.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\lib\fontawesome\css\fontawesome.min.css'
+2025-11-23 01:00:49.930 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/fontawesome/css/fontawesome.min.css - 200 98612 text/css 457.9198ms
+2025-11-23 01:00:49.923 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/css/site.css - 200 667 text/css 62.874ms
+2025-11-23 01:00:49.929 +06:00 [INF] Sending file. Request path: '/lib/ag-grid/ag-theme-alpine.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\lib\ag-grid\ag-theme-alpine.css'
+2025-11-23 01:00:49.921 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/select2/css/select2.min.css - 200 18928 text/css 88.7145ms
+2025-11-23 01:00:49.940 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_vs/browserLink - null null
+2025-11-23 01:00:49.954 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/ag-grid/ag-theme-alpine.css - 200 41208 text/css 43.3127ms
+2025-11-23 01:00:49.958 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-23 01:00:49.987 +06:00 [INF] Sending file. Request path: '/lib/ag-grid/ag-grid.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\lib\ag-grid\ag-grid.css'
+2025-11-23 01:00:50.301 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_vs/browserLink - 200 null text/javascript; charset=UTF-8 360.5198ms
+2025-11-23 01:00:50.312 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/ag-grid/ag-grid.css - 200 218079 text/css 433.3328ms
+2025-11-23 01:00:50.312 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 354.0715ms
+2025-11-23 01:00:58.838 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/L1JvbGUvSW5kZXg= - null null
+2025-11-23 01:00:58.940 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI)'
+2025-11-23 01:00:58.950 +06:00 [INF] Route matched with {action = "Index", controller = "Role"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller Hospital.WebUI.Controllers.RoleController (Hospital.WebUI).
+2025-11-23 01:00:58.958 +06:00 [INF] Executing ViewResult, running view Index.
+2025-11-23 01:00:59.011 +06:00 [INF] Executed ViewResult - view Index executed in 55.0638ms.
+2025-11-23 01:00:59.021 +06:00 [INF] Executed action Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI) in 66.0359ms
+2025-11-23 01:00:59.024 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI)'
+2025-11-23 01:00:59.044 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/Role/Index - 200 null text/html; charset=utf-8 206.6791ms
+2025-11-23 01:00:59.155 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-23 01:00:59.523 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 368.2367ms
+2025-11-23 01:00:59.460 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_vs/browserLink - null null
+2025-11-23 01:00:59.309 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/fonts/Feather.ttf?sdxovp - null null
+2025-11-23 01:01:00.870 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_vs/browserLink - 200 null text/javascript; charset=UTF-8 1410.0899ms
+2025-11-23 01:01:01.086 +06:00 [INF] Sending file. Request path: '/fonts/Feather.ttf'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\fonts\Feather.ttf'
+2025-11-23 01:01:01.091 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/fonts/Feather.ttf?sdxovp - 200 65112 application/x-font-ttf 1782.5687ms
+2025-11-23 01:01:05.930 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/css/style.css.map - null null
+2025-11-23 01:01:05.938 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/installHook.js.map - null null
+2025-11-23 01:01:06.099 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/css/bootstrap.css.map - null null
+2025-11-23 01:01:06.435 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 01:01:06.578 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 01:01:06.579 +06:00 [INF] The file /lib/bootstrap/dist/css/bootstrap.css.map was not modified
+2025-11-23 01:01:06.582 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 01:01:06.583 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 01:01:06.584 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/css/bootstrap.css.map - 304 null text/plain 485.2819ms
+2025-11-23 01:01:06.597 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 01:01:06.601 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 01:01:06.625 +06:00 [INF] Executed ViewResult - view Error executed in 30.6255ms.
+2025-11-23 01:01:06.639 +06:00 [INF] Executed ViewResult - view Error executed in 38.1546ms.
+2025-11-23 01:01:06.639 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 48.0626ms
+2025-11-23 01:01:06.641 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 40.8756ms
+2025-11-23 01:01:06.644 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 01:01:06.648 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 01:01:06.652 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/installHook.js.map - 404 27628 text/html; charset=utf-8 713.8109ms
+2025-11-23 01:01:06.652 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/css/style.css.map - 404 27628 text/html; charset=utf-8 721.8141ms
+2025-11-23 01:01:06.661 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/installHook.js.map, Response status code: 404
+2025-11-23 01:01:06.667 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/css/style.css.map, Response status code: 404
+2025-11-23 21:15:52.574 +06:00 [INF] ✅ Application started successfully at "2025-11-23T15:15:52.4623230Z"
+2025-11-23 21:15:57.594 +06:00 [INF] User profile is available. Using 'C:\Users\azizu\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-23 21:16:02.747 +06:00 [INF] Now listening on: http://localhost:5025
+2025-11-23 21:16:04.394 +06:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-23 21:16:05.070 +06:00 [INF] Hosting environment: Development
+2025-11-23 21:16:05.887 +06:00 [INF] Content root path: E:\asp\Hospital\Hospital.WebUI
+2025-11-23 21:16:10.929 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/ - null null
+2025-11-23 21:16:15.711 +06:00 [WRN] Failed to determine the https port for redirect.
+2025-11-23 21:16:16.662 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.AccountController.Login (Hospital.WebUI)'
+2025-11-23 21:16:17.715 +06:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller Hospital.WebUI.Controllers.AccountController (Hospital.WebUI).
+2025-11-23 21:16:21.739 +06:00 [INF] Executing ViewResult, running view Login.
+2025-11-23 21:16:22.060 +06:00 [INF] Executed ViewResult - view Login executed in 349.0766ms.
+2025-11-23 21:16:22.070 +06:00 [INF] Executed action Hospital.WebUI.Controllers.AccountController.Login (Hospital.WebUI) in 4316.505ms
+2025-11-23 21:16:22.073 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.AccountController.Login (Hospital.WebUI)'
+2025-11-23 21:16:22.193 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/ - 200 null text/html; charset=utf-8 11340.8886ms
+2025-11-23 21:16:22.461 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/fontawesome/css/fontawesome.min.css - null null
+2025-11-23 21:16:22.550 +06:00 [INF] Sending file. Request path: '/lib/fontawesome/css/fontawesome.min.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\lib\fontawesome\css\fontawesome.min.css'
+2025-11-23 21:16:22.553 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/fontawesome/css/fontawesome.min.css - 499 98612 text/css 92.705ms
+2025-11-23 21:16:22.678 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/fontawesome/css/all.min.css - null null
+2025-11-23 21:16:22.750 +06:00 [INF] Sending file. Request path: '/lib/fontawesome/css/all.min.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\lib\fontawesome\css\all.min.css'
+2025-11-23 21:16:22.756 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/fontawesome/css/all.min.css - 200 126138 text/css 77.8973ms
+2025-11-23 21:16:22.787 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/css/site.css - null null
+2025-11-23 21:16:22.816 +06:00 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\css\site.css'
+2025-11-23 21:16:22.820 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/css/site.css - 499 667 text/css 32.3276ms
+2025-11-23 21:16:22.874 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/logo.png - null null
+2025-11-23 21:16:22.876 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/logo-white.png - null null
+2025-11-23 21:16:22.878 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/icons/mail.svg - null null
+2025-11-23 21:16:22.927 +06:00 [INF] Sending file. Request path: '/img/icons/mail.svg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\icons\mail.svg'
+2025-11-23 21:16:22.932 +06:00 [INF] Sending file. Request path: '/img/logo-white.png'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\logo-white.png'
+2025-11-23 21:16:22.943 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/icons/mail.svg - 200 497 image/svg+xml 64.8667ms
+2025-11-23 21:16:22.949 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/logo-white.png - 200 20096 image/png 72.5332ms
+2025-11-23 21:16:22.995 +06:00 [INF] Sending file. Request path: '/img/logo.png'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\logo.png'
+2025-11-23 21:16:23.015 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/logo.png - 200 251587 image/png 141.2743ms
+2025-11-23 21:16:23.226 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/js/site.js - null null
+2025-11-23 21:16:23.248 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/jquery-validation/dist/jquery.validate.min.js - null null
+2025-11-23 21:16:23.305 +06:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\js\site.js'
+2025-11-23 21:16:23.365 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/js/site.js - 200 231 text/javascript 136.3764ms
+2025-11-23 21:16:23.373 +06:00 [INF] Sending file. Request path: '/lib/jquery-validation/dist/jquery.validate.min.js'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\lib\jquery-validation\dist\jquery.validate.min.js'
+2025-11-23 21:16:23.392 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/jquery-validation/dist/jquery.validate.min.js - 200 25308 text/javascript 144.1923ms
+2025-11-23 21:16:23.494 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js - null null
+2025-11-23 21:16:23.593 +06:00 [INF] Sending file. Request path: '/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js'
+2025-11-23 21:16:23.741 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js - 200 5824 text/javascript 247.0369ms
+2025-11-23 21:16:24.706 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_vs/browserLink - null null
+2025-11-23 21:16:24.776 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-23 21:16:24.835 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_vs/browserLink - 200 null text/javascript; charset=UTF-8 128.413ms
+2025-11-23 21:16:24.841 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 65.3273ms
+2025-11-23 21:16:25.345 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/js/theme-script.js - null null
+2025-11-23 21:16:25.388 +06:00 [INF] The file /js/theme-script.js was not modified
+2025-11-23 21:16:25.405 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/js/theme-script.js - 304 null text/javascript 59.4291ms
+2025-11-23 21:16:26.242 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/favicon.png - null null
+2025-11-23 21:16:26.376 +06:00 [INF] Sending file. Request path: '/img/favicon.png'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\favicon.png'
+2025-11-23 21:16:26.381 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/favicon.png - 499 157212 image/png 139.4783ms
+2025-11-23 21:16:26.488 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/fontawesome/webfonts/fa-solid-900.woff2 - null null
+2025-11-23 21:16:26.545 +06:00 [INF] Sending file. Request path: '/lib/fontawesome/webfonts/fa-solid-900.woff2'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\lib\fontawesome\webfonts\fa-solid-900.woff2'
+2025-11-23 21:16:26.551 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/fontawesome/webfonts/fa-solid-900.woff2 - 499 157192 font/woff2 62.208ms
+2025-11-23 21:16:29.130 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-01.jpg - null null
+2025-11-23 21:16:29.170 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-02.jpg - null null
+2025-11-23 21:16:29.179 +06:00 [INF] Sending file. Request path: '//img/theme/theme-img-01.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\theme\theme-img-01.jpg'
+2025-11-23 21:16:29.182 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-03.jpg - null null
+2025-11-23 21:16:29.188 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-01.jpg - 200 67327 image/jpeg 57.8018ms
+2025-11-23 21:16:29.198 +06:00 [INF] Sending file. Request path: '//img/theme/theme-img-02.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\theme\theme-img-02.jpg'
+2025-11-23 21:16:29.201 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-07.jpg - null null
+2025-11-23 21:16:29.203 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-02.jpg - 200 76370 image/jpeg 33.1789ms
+2025-11-23 21:16:29.216 +06:00 [INF] Sending file. Request path: '//img/theme/theme-img-03.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\theme\theme-img-03.jpg'
+2025-11-23 21:16:29.219 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-05.jpg - null null
+2025-11-23 21:16:29.222 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-03.jpg - 200 64477 image/jpeg 40.3924ms
+2025-11-23 21:16:29.236 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-06.jpg - null null
+2025-11-23 21:16:29.241 +06:00 [INF] Sending file. Request path: '//img/theme/theme-img-07.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\theme\theme-img-07.jpg'
+2025-11-23 21:16:29.253 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-07.jpg - 200 57004 image/jpeg 52.0254ms
+2025-11-23 21:16:29.255 +06:00 [INF] Sending file. Request path: '//img/theme/theme-img-05.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\theme\theme-img-05.jpg'
+2025-11-23 21:16:29.265 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-05.jpg - 200 64178 image/jpeg 45.712ms
+2025-11-23 21:16:29.271 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-04.jpg - null null
+2025-11-23 21:16:29.278 +06:00 [INF] Sending file. Request path: '//img/theme/theme-img-06.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\theme\theme-img-06.jpg'
+2025-11-23 21:16:29.283 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-06.jpg - 200 58059 image/jpeg 46.4744ms
+2025-11-23 21:16:29.303 +06:00 [INF] Sending file. Request path: '//img/theme/theme-img-04.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\theme\theme-img-04.jpg'
+2025-11-23 21:16:29.307 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025//img/theme/theme-img-04.jpg - 200 60731 image/jpeg 35.5211ms
+2025-11-23 21:16:51.122 +06:00 [INF] Request starting HTTP/1.1 POST http://localhost:5025/ - application/x-www-form-urlencoded 251
+2025-11-23 21:16:51.183 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.AccountController.Login (Hospital.WebUI)'
+2025-11-23 21:16:51.216 +06:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Hospital.Application.DTOs.LoginDto) on controller Hospital.WebUI.Controllers.AccountController (Hospital.WebUI).
+2025-11-23 21:16:57.206 +06:00 [INF] Executed DbCommand (737ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[BloodGroup], [a].[City], [a].[ConcurrencyStamp], [a].[Designation], [a].[Dob], [a].[Email], [a].[EmailConfirmed], [a].[FacebookUrl], [a].[FirstName], [a].[HospitalName], [a].[HospitalTypeId], [a].[InstagramUrl], [a].[IsAdminDefault], [a].[IsSuperAdminDefault], [a].[Language], [a].[LastName], [a].[LinkedInUrl], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Qualification], [a].[RegionCode], [a].[SecurityStamp], [a].[Status], [a].[TenantId], [a].[ThemeMode], [a].[TwitterUrl], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2025-11-23 21:16:57.649 +06:00 [INF] Executed DbCommand (38ms) [Parameters=[@__normalizedUserName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[BloodGroup], [a].[City], [a].[ConcurrencyStamp], [a].[Designation], [a].[Dob], [a].[Email], [a].[EmailConfirmed], [a].[FacebookUrl], [a].[FirstName], [a].[HospitalName], [a].[HospitalTypeId], [a].[InstagramUrl], [a].[IsAdminDefault], [a].[IsSuperAdminDefault], [a].[Language], [a].[LastName], [a].[LinkedInUrl], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Qualification], [a].[RegionCode], [a].[SecurityStamp], [a].[Status], [a].[TenantId], [a].[ThemeMode], [a].[TwitterUrl], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @__normalizedUserName_0
+2025-11-23 21:16:58.319 +06:00 [INF] Executed DbCommand (59ms) [Parameters=[@__user_Id_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[Id], [a].[ClaimType], [a].[ClaimValue], [a].[UserId]
+FROM [AspNetUserClaims] AS [a]
+WHERE [a].[UserId] = @__user_Id_0
+2025-11-23 21:16:58.444 +06:00 [INF] Executed DbCommand (44ms) [Parameters=[@__userId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2025-11-23 21:16:58.481 +06:00 [INF] Executed DbCommand (8ms) [Parameters=[@__normalizedName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedName_0
+2025-11-23 21:16:58.550 +06:00 [INF] Executed DbCommand (17ms) [Parameters=[@__role_Id_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[ClaimType], [a].[ClaimValue]
+FROM [AspNetRoleClaims] AS [a]
+WHERE [a].[RoleId] = @__role_Id_0
+2025-11-23 21:16:58.572 +06:00 [INF] AuthenticationScheme: Identity.Application signed in.
+2025-11-23 21:16:58.591 +06:00 [INF] Executing RedirectResult, redirecting to /Dashboard/Index.
+2025-11-23 21:16:58.594 +06:00 [INF] Executed action Hospital.WebUI.Controllers.AccountController.Login (Hospital.WebUI) in 7375.6038ms
+2025-11-23 21:16:58.598 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.AccountController.Login (Hospital.WebUI)'
+2025-11-23 21:16:58.618 +06:00 [INF] Request finished HTTP/1.1 POST http://localhost:5025/ - 302 0 null 7495.7655ms
+2025-11-23 21:16:58.625 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/L0Rhc2hib2FyZC9JbmRleA== - null null
+2025-11-23 21:16:58.671 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.DashboardController.Index (Hospital.WebUI)'
+2025-11-23 21:16:58.675 +06:00 [INF] Route matched with {action = "Index", controller = "Dashboard"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller Hospital.WebUI.Controllers.DashboardController (Hospital.WebUI).
+2025-11-23 21:16:58.786 +06:00 [INF] Executing ViewResult, running view Index.
+2025-11-23 21:16:58.919 +06:00 [INF] Executed ViewResult - view Index executed in 136.2392ms.
+2025-11-23 21:16:58.922 +06:00 [INF] Executed action Hospital.WebUI.Controllers.DashboardController.Index (Hospital.WebUI) in 243.0761ms
+2025-11-23 21:16:58.925 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.DashboardController.Index (Hospital.WebUI)'
+2025-11-23 21:16:58.929 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/Dashboard/Index - 200 null text/html; charset=utf-8 303.8675ms
+2025-11-23 21:16:58.970 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/css/bootstrap-datetimepicker.min.css - null null
+2025-11-23 21:16:58.971 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/css/animate.css - null null
+2025-11-23 21:16:58.971 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/css/feather.css - null null
+2025-11-23 21:16:59.014 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/bootstrap-tagsinput/bootstrap-tagsinput.css - null null
+2025-11-23 21:16:59.053 +06:00 [INF] Sending file. Request path: '/css/feather.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\css\feather.css'
+2025-11-23 21:16:59.054 +06:00 [INF] Sending file. Request path: '/css/bootstrap-datetimepicker.min.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\css\bootstrap-datetimepicker.min.css'
+2025-11-23 21:16:59.068 +06:00 [INF] Sending file. Request path: '/lib/bootstrap-tagsinput/bootstrap-tagsinput.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\lib\bootstrap-tagsinput\bootstrap-tagsinput.css'
+2025-11-23 21:16:59.069 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/css/feather.css - 200 15572 text/css 97.9066ms
+2025-11-23 21:16:59.071 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/css/bootstrap-datetimepicker.min.css - 200 9491 text/css 100.199ms
+2025-11-23 21:16:59.072 +06:00 [INF] Sending file. Request path: '/css/animate.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\css\animate.css'
+2025-11-23 21:16:59.073 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/bootstrap-tagsinput/bootstrap-tagsinput.css - 200 1453 text/css 58.8608ms
+2025-11-23 21:16:59.079 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/select2/css/select2.min.css - null null
+2025-11-23 21:16:59.102 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/ag-grid/ag-grid.css - null null
+2025-11-23 21:16:59.115 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/ag-grid/ag-theme-alpine.css - null null
+2025-11-23 21:16:59.116 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/css/animate.css - 200 26550 text/css 144.6993ms
+2025-11-23 21:16:59.156 +06:00 [INF] Sending file. Request path: '/lib/select2/css/select2.min.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\lib\select2\css\select2.min.css'
+2025-11-23 21:16:59.171 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/select2/css/select2.min.css - 200 18928 text/css 92.1742ms
+2025-11-23 21:16:59.234 +06:00 [INF] Sending file. Request path: '/lib/ag-grid/ag-theme-alpine.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\lib\ag-grid\ag-theme-alpine.css'
+2025-11-23 21:16:59.268 +06:00 [INF] Sending file. Request path: '/lib/ag-grid/ag-grid.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\lib\ag-grid\ag-grid.css'
+2025-11-23 21:16:59.269 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/logo-small.png - null null
+2025-11-23 21:16:59.269 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/profiles/avator1.jpg - null null
+2025-11-23 21:16:59.273 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/ag-grid/ag-theme-alpine.css - 200 41208 text/css 165.2336ms
+2025-11-23 21:16:59.275 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/ag-grid/ag-grid.css - 200 218079 text/css 173.1875ms
+2025-11-23 21:16:59.297 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/profiles/avatar-01.jpg - null null
+2025-11-23 21:16:59.310 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/profiles/avatar-10.jpg - null null
+2025-11-23 21:16:59.315 +06:00 [INF] Sending file. Request path: '/img/profiles/avator1.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\profiles\avator1.jpg'
+2025-11-23 21:16:59.319 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/profiles/avator1.jpg - 200 30035 image/jpeg 49.9572ms
+2025-11-23 21:16:59.332 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/profiles/avatar-03.jpg - null null
+2025-11-23 21:16:59.332 +06:00 [INF] Sending file. Request path: '/img/profiles/avatar-01.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\profiles\avatar-01.jpg'
+2025-11-23 21:16:59.334 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/profiles/avatar-02.jpg - null null
+2025-11-23 21:16:59.342 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/profiles/avatar-01.jpg - 200 7857 image/jpeg 44.924ms
+2025-11-23 21:16:59.341 +06:00 [INF] Sending file. Request path: '/img/logo-small.png'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\logo-small.png'
+2025-11-23 21:16:59.350 +06:00 [INF] Sending file. Request path: '/img/profiles/avatar-10.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\profiles\avatar-10.jpg'
+2025-11-23 21:16:59.350 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/profiles/avatar-13.jpg - null null
+2025-11-23 21:16:59.362 +06:00 [INF] Sending file. Request path: '/img/profiles/avatar-03.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\profiles\avatar-03.jpg'
+2025-11-23 21:16:59.367 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/profiles/avatar-06.jpg - null null
+2025-11-23 21:16:59.369 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/logo-small.png - 200 157212 image/png 100.6391ms
+2025-11-23 21:16:59.371 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/profiles/avatar-10.jpg - 200 24503 image/jpeg 61.3564ms
+2025-11-23 21:16:59.408 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/profiles/avatar-03.jpg - 200 40478 image/jpeg 49.7573ms
+2025-11-23 21:16:59.408 +06:00 [INF] Sending file. Request path: '/img/profiles/avatar-02.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\profiles\avatar-02.jpg'
+2025-11-23 21:16:59.414 +06:00 [INF] Sending file. Request path: '/img/profiles/avatar-13.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\profiles\avatar-13.jpg'
+2025-11-23 21:16:59.445 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/profiles/avatar-17.jpg - null null
+2025-11-23 21:16:59.465 +06:00 [INF] Sending file. Request path: '/img/profiles/avatar-06.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\profiles\avatar-06.jpg'
+2025-11-23 21:16:59.471 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/icons/log-out.svg - null null
+2025-11-23 21:16:59.488 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/profiles/avatar-02.jpg - 200 48315 image/jpeg 153.8517ms
+2025-11-23 21:16:59.490 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/profiles/avatar-13.jpg - 200 38335 image/jpeg 140.5562ms
+2025-11-23 21:16:59.510 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/profiles/avatar-06.jpg - 200 48315 image/jpeg 142.5647ms
+2025-11-23 21:16:59.531 +06:00 [INF] Sending file. Request path: '/img/profiles/avatar-17.jpg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\profiles\avatar-17.jpg'
+2025-11-23 21:16:59.548 +06:00 [INF] Sending file. Request path: '/img/icons/log-out.svg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\icons\log-out.svg'
+2025-11-23 21:16:59.565 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/profiles/avatar-17.jpg - 200 31313 image/jpeg 120.6801ms
+2025-11-23 21:16:59.568 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/icons/log-out.svg - 200 918 image/svg+xml 97.7432ms
+2025-11-23 21:16:59.693 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/js/site.js - null null
+2025-11-23 21:16:59.706 +06:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\js\site.js'
+2025-11-23 21:16:59.710 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/js/site.js - 200 231 text/javascript 16.9925ms
+2025-11-23 21:16:59.732 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-23 21:16:59.732 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_vs/browserLink - null null
+2025-11-23 21:16:59.773 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 41.3642ms
+2025-11-23 21:16:59.807 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_vs/browserLink - 200 null text/javascript; charset=UTF-8 75.3042ms
+2025-11-23 21:17:01.976 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/ag-grid/ag-grid-community.min.js - null null
+2025-11-23 21:17:01.985 +06:00 [INF] The file /lib/ag-grid/ag-grid-community.min.js was not modified
+2025-11-23 21:17:01.987 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/ag-grid/ag-grid-community.min.js - 304 null text/javascript 11.1518ms
+2025-11-23 21:17:02.197 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/favicon.png - null null
+2025-11-23 21:17:02.350 +06:00 [INF] Sending file. Request path: '/img/favicon.png'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\favicon.png'
+2025-11-23 21:17:02.354 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/favicon.png - 499 157212 image/png 156.4277ms
+2025-11-23 21:19:02.400 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/L0Rhc2hib2FyZC9JbmRleA== - null null
+2025-11-23 21:19:02.431 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.DashboardController.Index (Hospital.WebUI)'
+2025-11-23 21:19:02.435 +06:00 [INF] Route matched with {action = "Index", controller = "Dashboard"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller Hospital.WebUI.Controllers.DashboardController (Hospital.WebUI).
+2025-11-23 21:19:02.444 +06:00 [INF] Executing ViewResult, running view Index.
+2025-11-23 21:19:02.549 +06:00 [INF] Executed ViewResult - view Index executed in 107.6944ms.
+2025-11-23 21:19:02.551 +06:00 [INF] Executed action Hospital.WebUI.Controllers.DashboardController.Index (Hospital.WebUI) in 110.8118ms
+2025-11-23 21:19:02.554 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.DashboardController.Index (Hospital.WebUI)'
+2025-11-23 21:19:02.557 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/Dashboard/Index - 200 null text/html; charset=utf-8 157.5154ms
+2025-11-23 21:19:02.609 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-23 21:19:02.631 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 21.3268ms
+2025-11-23 21:19:02.739 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/js/site.js - null null
+2025-11-23 21:19:02.740 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_vs/browserLink - null null
+2025-11-23 21:19:02.743 +06:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\js\site.js'
+2025-11-23 21:19:02.748 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/js/site.js - 200 231 text/javascript 9.6795ms
+2025-11-23 21:19:02.752 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_vs/browserLink - 200 null text/javascript; charset=UTF-8 12.3ms
+2025-11-23 21:19:04.489 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/favicon.png - null null
+2025-11-23 21:19:04.507 +06:00 [INF] Sending file. Request path: '/img/favicon.png'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\favicon.png'
+2025-11-23 21:19:04.510 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/favicon.png - 200 157212 image/png 20.6668ms
+2025-11-23 21:19:39.471 +06:00 [INF] ✅ Application started successfully at "2025-11-23T15:19:39.4583532Z"
+2025-11-23 21:19:39.617 +06:00 [INF] User profile is available. Using 'C:\Users\azizu\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-23 21:19:39.931 +06:00 [INF] Now listening on: http://localhost:5025
+2025-11-23 21:19:40.052 +06:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-23 21:19:40.054 +06:00 [INF] Hosting environment: Development
+2025-11-23 21:19:40.056 +06:00 [INF] Content root path: E:\asp\Hospital\Hospital.WebUI
+2025-11-23 21:19:41.702 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/ - null null
+2025-11-23 21:19:42.051 +06:00 [WRN] Failed to determine the https port for redirect.
+2025-11-23 21:19:42.811 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.AccountController.Login (Hospital.WebUI)'
+2025-11-23 21:19:42.851 +06:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller Hospital.WebUI.Controllers.AccountController (Hospital.WebUI).
+2025-11-23 21:19:42.902 +06:00 [INF] Executing RedirectResult, redirecting to /Dashboard/Index.
+2025-11-23 21:19:42.917 +06:00 [INF] Executed action Hospital.WebUI.Controllers.AccountController.Login (Hospital.WebUI) in 52.9416ms
+2025-11-23 21:19:42.927 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.AccountController.Login (Hospital.WebUI)'
+2025-11-23 21:19:42.962 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/ - 302 0 null 1283.812ms
+2025-11-23 21:19:43.064 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/L0Rhc2hib2FyZC9JbmRleA== - null null
+2025-11-23 21:19:43.158 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.DashboardController.Index (Hospital.WebUI)'
+2025-11-23 21:19:43.166 +06:00 [INF] Route matched with {action = "Index", controller = "Dashboard"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller Hospital.WebUI.Controllers.DashboardController (Hospital.WebUI).
+2025-11-23 21:19:43.474 +06:00 [INF] Executing ViewResult, running view Index.
+2025-11-23 21:19:43.744 +06:00 [INF] Executed ViewResult - view Index executed in 307.0849ms.
+2025-11-23 21:19:43.747 +06:00 [INF] Executed action Hospital.WebUI.Controllers.DashboardController.Index (Hospital.WebUI) in 569.4088ms
+2025-11-23 21:19:43.750 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.DashboardController.Index (Hospital.WebUI)'
+2025-11-23 21:19:43.827 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/Dashboard/Index - 200 null text/html; charset=utf-8 764.1437ms
+2025-11-23 21:19:44.005 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/fontawesome/css/fontawesome.min.css - null null
+2025-11-23 21:19:44.023 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-23 21:19:44.025 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/fontawesome/css/all.min.css - null null
+2025-11-23 21:19:44.030 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/css/bootstrap-datetimepicker.min.css - null null
+2025-11-23 21:19:44.034 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/css/animate.css - null null
+2025-11-23 21:19:44.236 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/css/feather.css - null null
+2025-11-23 21:19:44.281 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 257.5376ms
+2025-11-23 21:19:44.318 +06:00 [INF] Sending file. Request path: '/css/animate.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\css\animate.css'
+2025-11-23 21:19:44.318 +06:00 [INF] Sending file. Request path: '/css/bootstrap-datetimepicker.min.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\css\bootstrap-datetimepicker.min.css'
+2025-11-23 21:19:44.321 +06:00 [INF] Sending file. Request path: '/css/feather.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\css\feather.css'
+2025-11-23 21:19:44.344 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/bootstrap-tagsinput/bootstrap-tagsinput.css - null null
+2025-11-23 21:19:44.349 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/css/animate.css - 200 26550 text/css 315.1457ms
+2025-11-23 21:19:44.349 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/css/bootstrap-datetimepicker.min.css - 200 9491 text/css 319.935ms
+2025-11-23 21:19:44.353 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/css/feather.css - 200 15572 text/css 116.4319ms
+2025-11-23 21:19:44.379 +06:00 [INF] Sending file. Request path: '/lib/bootstrap-tagsinput/bootstrap-tagsinput.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\lib\bootstrap-tagsinput\bootstrap-tagsinput.css'
+2025-11-23 21:19:44.384 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/select2/css/select2.min.css - null null
+2025-11-23 21:19:44.391 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/js/site.js - null null
+2025-11-23 21:19:44.397 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/css/site.css - null null
+2025-11-23 21:19:44.399 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/bootstrap-tagsinput/bootstrap-tagsinput.css - 200 1453 text/css 55.3817ms
+2025-11-23 21:19:44.408 +06:00 [INF] Sending file. Request path: '/lib/select2/css/select2.min.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\lib\select2\css\select2.min.css'
+2025-11-23 21:19:44.411 +06:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\js\site.js'
+2025-11-23 21:19:44.416 +06:00 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\css\site.css'
+2025-11-23 21:19:44.425 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/select2/css/select2.min.css - 200 18928 text/css 40.9033ms
+2025-11-23 21:19:44.426 +06:00 [INF] Sending file. Request path: '/lib/fontawesome/css/fontawesome.min.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\lib\fontawesome\css\fontawesome.min.css'
+2025-11-23 21:19:44.428 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/js/site.js - 200 231 text/javascript 36.2675ms
+2025-11-23 21:19:44.430 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/css/site.css - 200 667 text/css 33.491ms
+2025-11-23 21:19:44.438 +06:00 [INF] Sending file. Request path: '/lib/fontawesome/css/all.min.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\lib\fontawesome\css\all.min.css'
+2025-11-23 21:19:44.443 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/fontawesome/css/fontawesome.min.css - 200 98612 text/css 438.7492ms
+2025-11-23 21:19:44.459 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_vs/browserLink - null null
+2025-11-23 21:19:44.469 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/fontawesome/css/all.min.css - 200 126138 text/css 443.6708ms
+2025-11-23 21:19:44.615 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_vs/browserLink - 200 null text/javascript; charset=UTF-8 156.3838ms
+2025-11-23 21:19:47.217 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/favicon.png - null null
+2025-11-23 21:19:47.376 +06:00 [INF] Sending file. Request path: '/img/favicon.png'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\favicon.png'
+2025-11-23 21:19:47.400 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/favicon.png - 499 157212 image/png 182.4848ms
+2025-11-23 21:22:56.871 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/sales-dashboard.html - null null
+2025-11-23 21:22:57.265 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:22:57.272 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 21:22:57.280 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 21:22:57.291 +06:00 [INF] Executed ViewResult - view Error executed in 13.3747ms.
+2025-11-23 21:22:57.294 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 18.746ms
+2025-11-23 21:22:57.297 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:22:57.300 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/sales-dashboard.html - 404 27732 text/html; charset=utf-8 429.6056ms
+2025-11-23 21:22:57.310 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/sales-dashboard.html, Response status code: 404
+2025-11-23 21:22:57.453 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/js/site.js - null null
+2025-11-23 21:22:57.535 +06:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\js\site.js'
+2025-11-23 21:22:57.550 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/js/site.js - 200 231 text/javascript 97.6629ms
+2025-11-23 21:22:58.883 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/favicon.png - null null
+2025-11-23 21:22:58.914 +06:00 [INF] Sending file. Request path: '/img/favicon.png'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\favicon.png'
+2025-11-23 21:22:58.919 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/favicon.png - 200 157212 image/png 35.998ms
+2025-11-23 21:23:01.949 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/L1JvbGUvSW5kZXg= - null null
+2025-11-23 21:23:01.957 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI)'
+2025-11-23 21:23:01.961 +06:00 [INF] Route matched with {action = "Index", controller = "Role"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller Hospital.WebUI.Controllers.RoleController (Hospital.WebUI).
+2025-11-23 21:23:01.969 +06:00 [INF] Executing ViewResult, running view Index.
+2025-11-23 21:23:01.984 +06:00 [INF] Executed ViewResult - view Index executed in 16.513ms.
+2025-11-23 21:23:01.986 +06:00 [INF] Executed action Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI) in 21.0142ms
+2025-11-23 21:23:01.988 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI)'
+2025-11-23 21:23:01.990 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/Role/Index - 200 null text/html; charset=utf-8 41.7387ms
+2025-11-23 21:23:02.074 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/icons/pdf.svg - null null
+2025-11-23 21:23:02.074 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/icons/excel.svg - null null
+2025-11-23 21:23:02.163 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-23 21:23:02.323 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 217.5659ms
+2025-11-23 21:23:02.318 +06:00 [INF] Sending file. Request path: '/img/icons/excel.svg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\icons\excel.svg'
+2025-11-23 21:23:02.305 +06:00 [INF] Sending file. Request path: '/img/icons/pdf.svg'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\icons\pdf.svg'
+2025-11-23 21:23:02.164 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_vs/browserLink - null null
+2025-11-23 21:23:02.252 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/fonts/Feather.ttf?sdxovp - null null
+2025-11-23 21:23:02.368 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/icons/excel.svg - 200 25278 image/svg+xml 293.2631ms
+2025-11-23 21:23:02.370 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/icons/pdf.svg - 200 23121 image/svg+xml 295.5193ms
+2025-11-23 21:23:02.427 +06:00 [INF] Sending file. Request path: '/fonts/Feather.ttf'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\fonts\Feather.ttf'
+2025-11-23 21:23:02.437 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_vs/browserLink - 200 null text/javascript; charset=UTF-8 273.4628ms
+2025-11-23 21:23:02.473 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/fonts/Feather.ttf?sdxovp - 200 65112 application/x-font-ttf 221.0288ms
+2025-11-23 21:23:03.831 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/favicon.png - null null
+2025-11-23 21:23:03.842 +06:00 [INF] Sending file. Request path: '/img/favicon.png'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\favicon.png'
+2025-11-23 21:23:03.852 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/favicon.png - 200 157212 image/png 20.7344ms
+2025-11-23 21:23:08.440 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/fontawesome/css/all.min.css - null null
+2025-11-23 21:23:08.499 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/fontawesome/css/all.min.css - null null
+2025-11-23 21:23:08.498 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/css/site.css - null null
+2025-11-23 21:23:08.496 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/css/site.css - null null
+2025-11-23 21:23:09.485 +06:00 [INF] Sending file. Request path: '/lib/fontawesome/css/all.min.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\lib\fontawesome\css\all.min.css'
+2025-11-23 21:23:09.490 +06:00 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\css\site.css'
+2025-11-23 21:23:08.496 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/fontawesome/css/all.min.css - null null
+2025-11-23 21:23:08.472 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/fontawesome/css/all.min.css - null null
+2025-11-23 21:23:09.499 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/fontawesome/css/all.min.css - 499 126138 text/css 1000.4486ms
+2025-11-23 21:23:09.501 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/css/site.css - 499 667 text/css 1003.2438ms
+2025-11-23 21:23:09.497 +06:00 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\css\site.css'
+2025-11-23 21:23:09.506 +06:00 [INF] Sending file. Request path: '/lib/fontawesome/css/all.min.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\lib\fontawesome\css\all.min.css'
+2025-11-23 21:23:08.772 +06:00 [INF] Sending file. Request path: '/lib/fontawesome/css/all.min.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\lib\fontawesome\css\all.min.css'
+2025-11-23 21:23:09.515 +06:00 [INF] Sending file. Request path: '/lib/fontawesome/css/all.min.css'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\lib\fontawesome\css\all.min.css'
+2025-11-23 21:23:09.576 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/css/site.css - 499 667 text/css 1079.7226ms
+2025-11-23 21:23:09.584 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/fontawesome/css/all.min.css - 499 126138 text/css 1088.5384ms
+2025-11-23 21:23:09.591 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/fontawesome/css/all.min.css - 499 126138 text/css 1150.9444ms
+2025-11-23 21:23:09.626 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/fontawesome/css/all.min.css - 499 126138 text/css 1153.6182ms
+2025-11-23 21:23:10.513 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/sweetalert/sweetalerts.min.js - null null
+2025-11-23 21:23:10.530 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/js/site.js - null null
+2025-11-23 21:23:10.593 +06:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\js\site.js'
+2025-11-23 21:23:10.662 +06:00 [INF] Sending file. Request path: '/lib/sweetalert/sweetalerts.min.js'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\lib\sweetalert\sweetalerts.min.js'
+2025-11-23 21:23:10.739 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/js/site.js - 200 231 text/javascript 208.4819ms
+2025-11-23 21:23:10.742 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/sweetalert/sweetalerts.min.js - 499 12479 text/javascript 229.3775ms
+2025-11-23 21:23:11.207 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/css/style.css.map - null null
+2025-11-23 21:23:11.227 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/installHook.js.map - null null
+2025-11-23 21:23:11.270 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/css/bootstrap.css.map - null null
+2025-11-23 21:23:11.719 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:23:11.832 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:23:11.841 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 21:23:11.837 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 21:23:11.836 +06:00 [INF] The file /lib/bootstrap/dist/css/bootstrap.css.map was not modified
+2025-11-23 21:23:11.851 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 21:23:11.853 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 21:23:11.855 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/css/bootstrap.css.map - 304 null text/plain 584.7702ms
+2025-11-23 21:23:11.880 +06:00 [INF] Executed ViewResult - view Error executed in 29.4381ms.
+2025-11-23 21:23:11.906 +06:00 [INF] Executed ViewResult - view Error executed in 53.275ms.
+2025-11-23 21:23:11.913 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 62.7295ms
+2025-11-23 21:23:11.916 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 63.3478ms
+2025-11-23 21:23:11.918 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:23:11.921 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:23:11.923 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/installHook.js.map - 404 27732 text/html; charset=utf-8 696.518ms
+2025-11-23 21:23:11.925 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/css/style.css.map - 404 27732 text/html; charset=utf-8 718.5221ms
+2025-11-23 21:23:11.933 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/installHook.js.map, Response status code: 404
+2025-11-23 21:23:11.938 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/css/style.css.map, Response status code: 404
+2025-11-23 21:24:13.869 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/L1JvbGUvSW5kZXg= - null null
+2025-11-23 21:24:13.981 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI)'
+2025-11-23 21:24:13.986 +06:00 [INF] Route matched with {action = "Index", controller = "Role"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller Hospital.WebUI.Controllers.RoleController (Hospital.WebUI).
+2025-11-23 21:24:13.994 +06:00 [INF] Executing ViewResult, running view Index.
+2025-11-23 21:24:14.104 +06:00 [INF] Executed ViewResult - view Index executed in 112.3722ms.
+2025-11-23 21:24:14.322 +06:00 [INF] Executed action Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI) in 330.9864ms
+2025-11-23 21:24:14.347 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI)'
+2025-11-23 21:24:14.354 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/Role/Index - 200 null text/html; charset=utf-8 485.3295ms
+2025-11-23 21:24:14.601 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/js/site.js - null null
+2025-11-23 21:24:14.602 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-23 21:24:14.602 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_vs/browserLink - null null
+2025-11-23 21:24:14.639 +06:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\js\site.js'
+2025-11-23 21:24:14.661 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 59.9854ms
+2025-11-23 21:24:14.702 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/js/site.js - 200 231 text/javascript 100.5565ms
+2025-11-23 21:24:14.704 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_vs/browserLink - 200 null text/javascript; charset=UTF-8 101.5171ms
+2025-11-23 21:24:17.298 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/favicon.png - null null
+2025-11-23 21:24:17.383 +06:00 [INF] Sending file. Request path: '/img/favicon.png'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\favicon.png'
+2025-11-23 21:24:17.385 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/favicon.png - 499 157212 image/png 87.066ms
+2025-11-23 21:24:17.966 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/installHook.js.map - null null
+2025-11-23 21:24:18.479 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:24:18.484 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 21:24:18.497 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 21:24:18.512 +06:00 [INF] Executed ViewResult - view Error executed in 16.3959ms.
+2025-11-23 21:24:18.514 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 24.7529ms
+2025-11-23 21:24:18.516 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:24:18.519 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/installHook.js.map - 404 27732 text/html; charset=utf-8 552.7736ms
+2025-11-23 21:24:18.546 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/installHook.js.map, Response status code: 404
+2025-11-23 21:24:33.490 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/installHook.js.map - null null
+2025-11-23 21:24:33.520 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/js/feather.min.js.map - null null
+2025-11-23 21:24:33.729 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/js/bootstrap.js.map - null null
+2025-11-23 21:24:33.880 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:24:34.113 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:24:34.115 +06:00 [INF] The file /lib/bootstrap/dist/js/bootstrap.js.map was not modified
+2025-11-23 21:24:34.117 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 21:24:34.119 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 21:24:34.121 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/js/bootstrap.js.map - 304 null text/plain 391.557ms
+2025-11-23 21:24:34.128 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 21:24:34.132 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 21:24:34.149 +06:00 [INF] Executed ViewResult - view Error executed in 16.3878ms.
+2025-11-23 21:24:34.148 +06:00 [INF] Executed ViewResult - view Error executed in 21.1125ms.
+2025-11-23 21:24:34.196 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 63.759ms
+2025-11-23 21:24:34.198 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 71.8477ms
+2025-11-23 21:24:34.200 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:24:34.202 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:24:34.206 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/js/feather.min.js.map - 404 27732 text/html; charset=utf-8 685.5029ms
+2025-11-23 21:24:34.223 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/installHook.js.map - 404 27732 text/html; charset=utf-8 733.2662ms
+2025-11-23 21:24:34.254 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/js/feather.min.js.map, Response status code: 404
+2025-11-23 21:24:34.259 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/installHook.js.map, Response status code: 404
+2025-11-23 21:25:03.774 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/L1JvbGUvSW5kZXg= - null null
+2025-11-23 21:25:03.781 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI)'
+2025-11-23 21:25:03.785 +06:00 [INF] Route matched with {action = "Index", controller = "Role"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller Hospital.WebUI.Controllers.RoleController (Hospital.WebUI).
+2025-11-23 21:25:03.792 +06:00 [INF] Executing ViewResult, running view Index.
+2025-11-23 21:25:03.828 +06:00 [INF] Executed ViewResult - view Index executed in 37.3131ms.
+2025-11-23 21:25:03.836 +06:00 [INF] Executed action Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI) in 47.3063ms
+2025-11-23 21:25:03.839 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI)'
+2025-11-23 21:25:03.842 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/Role/Index - 200 null text/html; charset=utf-8 68.0232ms
+2025-11-23 21:25:03.968 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_vs/browserLink - null null
+2025-11-23 21:25:03.970 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-23 21:25:03.990 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 20.5861ms
+2025-11-23 21:25:03.995 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_vs/browserLink - 200 null text/javascript; charset=UTF-8 26.7246ms
+2025-11-23 21:25:04.113 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/installHook.js.map - null null
+2025-11-23 21:25:04.299 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:25:04.304 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 21:25:04.309 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 21:25:04.317 +06:00 [INF] Executed ViewResult - view Error executed in 8.7177ms.
+2025-11-23 21:25:04.329 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 20.1146ms
+2025-11-23 21:25:04.332 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:25:04.340 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/installHook.js.map - 404 27732 text/html; charset=utf-8 226.6816ms
+2025-11-23 21:25:04.358 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/installHook.js.map, Response status code: 404
+2025-11-23 21:25:05.648 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/js/feather.min.js.map - null null
+2025-11-23 21:25:06.002 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/js/bootstrap.js.map - null null
+2025-11-23 21:25:06.329 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/favicon.png - null null
+2025-11-23 21:25:07.200 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:25:07.293 +06:00 [INF] The file /lib/bootstrap/dist/js/bootstrap.js.map was not modified
+2025-11-23 21:25:07.369 +06:00 [INF] Sending file. Request path: '/img/favicon.png'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\favicon.png'
+2025-11-23 21:25:07.377 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 21:25:07.383 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/js/bootstrap.js.map - 304 null text/plain 1381.886ms
+2025-11-23 21:25:07.396 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/favicon.png - 499 157212 image/png 1067.5572ms
+2025-11-23 21:25:07.410 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 21:25:07.478 +06:00 [INF] Executed ViewResult - view Error executed in 68.0012ms.
+2025-11-23 21:25:07.487 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 77.0933ms
+2025-11-23 21:25:07.529 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:25:07.533 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/js/feather.min.js.map - 404 27732 text/html; charset=utf-8 1884.9553ms
+2025-11-23 21:25:07.549 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/js/feather.min.js.map, Response status code: 404
+2025-11-23 21:25:10.675 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/js/bootstrap.js.map - null null
+2025-11-23 21:25:10.722 +06:00 [INF] The file /lib/bootstrap/dist/js/bootstrap.js.map was not modified
+2025-11-23 21:25:10.727 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/js/bootstrap.js.map - 304 null text/plain 51.4915ms
+2025-11-23 21:25:48.964 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/L1JvbGUvSW5kZXg= - null null
+2025-11-23 21:25:48.970 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI)'
+2025-11-23 21:25:48.973 +06:00 [INF] Route matched with {action = "Index", controller = "Role"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller Hospital.WebUI.Controllers.RoleController (Hospital.WebUI).
+2025-11-23 21:25:48.977 +06:00 [INF] Executing ViewResult, running view Index.
+2025-11-23 21:25:48.992 +06:00 [INF] Executed ViewResult - view Index executed in 16.0345ms.
+2025-11-23 21:25:48.996 +06:00 [INF] Executed action Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI) in 20.4932ms
+2025-11-23 21:25:48.998 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI)'
+2025-11-23 21:25:49.000 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/Role/Index - 200 null text/html; charset=utf-8 35.8042ms
+2025-11-23 21:25:49.108 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_vs/browserLink - null null
+2025-11-23 21:25:49.110 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-23 21:25:49.122 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_vs/browserLink - 200 null text/javascript; charset=UTF-8 14.4002ms
+2025-11-23 21:25:49.124 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 14.0315ms
+2025-11-23 21:25:49.214 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/installHook.js.map - null null
+2025-11-23 21:25:49.474 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:25:49.508 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 21:25:49.533 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 21:25:49.547 +06:00 [INF] Executed ViewResult - view Error executed in 14.053ms.
+2025-11-23 21:25:49.594 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 61.2333ms
+2025-11-23 21:25:49.700 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:25:49.730 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/installHook.js.map - 404 27732 text/html; charset=utf-8 516.2687ms
+2025-11-23 21:25:49.792 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/installHook.js.map, Response status code: 404
+2025-11-23 21:25:51.076 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/js/feather.min.js.map - null null
+2025-11-23 21:25:51.501 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/js/bootstrap.js.map - null null
+2025-11-23 21:25:51.587 +06:00 [INF] The file /lib/bootstrap/dist/js/bootstrap.js.map was not modified
+2025-11-23 21:25:51.582 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/favicon.png - null null
+2025-11-23 21:25:51.567 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:25:51.610 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/js/bootstrap.js.map - 304 null text/plain 197.1491ms
+2025-11-23 21:25:51.624 +06:00 [INF] Sending file. Request path: '/img/favicon.png'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\favicon.png'
+2025-11-23 21:25:51.624 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 21:25:51.747 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/favicon.png - 200 157212 image/png 165.3913ms
+2025-11-23 21:25:51.765 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 21:25:52.475 +06:00 [INF] Executed ViewResult - view Error executed in 710.741ms.
+2025-11-23 21:25:52.505 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 741.0772ms
+2025-11-23 21:25:52.515 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:25:52.532 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/js/feather.min.js.map - 404 27732 text/html; charset=utf-8 1456.0363ms
+2025-11-23 21:25:52.580 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/js/feather.min.js.map, Response status code: 404
+2025-11-23 21:43:17.698 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/L1JvbGUvSW5kZXg= - null null
+2025-11-23 21:43:17.724 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI)'
+2025-11-23 21:43:17.732 +06:00 [INF] Route matched with {action = "Index", controller = "Role"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller Hospital.WebUI.Controllers.RoleController (Hospital.WebUI).
+2025-11-23 21:43:17.737 +06:00 [INF] Executing ViewResult, running view Index.
+2025-11-23 21:43:17.769 +06:00 [INF] Executed ViewResult - view Index executed in 33.1635ms.
+2025-11-23 21:43:17.772 +06:00 [INF] Executed action Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI) in 36.3755ms
+2025-11-23 21:43:17.775 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI)'
+2025-11-23 21:43:17.783 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/Role/Index - 200 null text/html; charset=utf-8 85.4459ms
+2025-11-23 21:43:17.940 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-23 21:43:18.003 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 63.3813ms
+2025-11-23 21:43:18.027 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_vs/browserLink - null null
+2025-11-23 21:43:18.039 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/js/site.js - null null
+2025-11-23 21:43:18.059 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_vs/browserLink - 200 null text/javascript; charset=UTF-8 31.967ms
+2025-11-23 21:43:18.063 +06:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\js\site.js'
+2025-11-23 21:43:18.073 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/js/site.js - 200 231 text/javascript 34.3413ms
+2025-11-23 21:43:18.109 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/installHook.js.map - null null
+2025-11-23 21:43:18.278 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:43:18.280 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 21:43:18.283 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 21:43:18.289 +06:00 [INF] Executed ViewResult - view Error executed in 5.9755ms.
+2025-11-23 21:43:18.291 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 8.0941ms
+2025-11-23 21:43:18.293 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:43:18.294 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/installHook.js.map - 404 27732 text/html; charset=utf-8 185.6787ms
+2025-11-23 21:43:18.299 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/installHook.js.map, Response status code: 404
+2025-11-23 21:43:19.279 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/js/feather.min.js.map - null null
+2025-11-23 21:43:19.400 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:43:19.402 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 21:43:19.405 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 21:43:19.407 +06:00 [INF] Executed ViewResult - view Error executed in 2.121ms.
+2025-11-23 21:43:19.409 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 4.9173ms
+2025-11-23 21:43:19.412 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:43:19.414 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/js/feather.min.js.map - 404 27732 text/html; charset=utf-8 134.3619ms
+2025-11-23 21:43:19.420 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/js/feather.min.js.map, Response status code: 404
+2025-11-23 21:43:19.521 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/js/bootstrap.js.map - null null
+2025-11-23 21:43:19.552 +06:00 [INF] The file /lib/bootstrap/dist/js/bootstrap.js.map was not modified
+2025-11-23 21:43:19.554 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/js/bootstrap.js.map - 304 null text/plain 33.0079ms
+2025-11-23 21:43:19.863 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/favicon.png - null null
+2025-11-23 21:43:19.905 +06:00 [INF] Sending file. Request path: '/img/favicon.png'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\favicon.png'
+2025-11-23 21:43:19.908 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/favicon.png - 499 157212 image/png 44.8299ms
+2025-11-23 21:44:42.312 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/L1JvbGUvSW5kZXg= - null null
+2025-11-23 21:44:42.320 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI)'
+2025-11-23 21:44:42.323 +06:00 [INF] Route matched with {action = "Index", controller = "Role"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller Hospital.WebUI.Controllers.RoleController (Hospital.WebUI).
+2025-11-23 21:44:42.326 +06:00 [INF] Executing ViewResult, running view Index.
+2025-11-23 21:44:42.348 +06:00 [INF] Executed ViewResult - view Index executed in 22.174ms.
+2025-11-23 21:44:42.352 +06:00 [INF] Executed action Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI) in 26.5029ms
+2025-11-23 21:44:42.354 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI)'
+2025-11-23 21:44:42.356 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/Role/Index - 200 null text/html; charset=utf-8 44.7843ms
+2025-11-23 21:44:42.493 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-23 21:44:42.514 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/js/site.js - null null
+2025-11-23 21:44:42.515 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_vs/browserLink - null null
+2025-11-23 21:44:42.516 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 22.4159ms
+2025-11-23 21:44:42.520 +06:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\js\site.js'
+2025-11-23 21:44:42.537 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_vs/browserLink - 200 null text/javascript; charset=UTF-8 22.4133ms
+2025-11-23 21:44:42.539 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/js/site.js - 200 231 text/javascript 24.5073ms
+2025-11-23 21:44:42.604 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/installHook.js.map - null null
+2025-11-23 21:44:42.745 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:44:42.748 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 21:44:42.751 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 21:44:42.758 +06:00 [INF] Executed ViewResult - view Error executed in 6.8094ms.
+2025-11-23 21:44:42.760 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 9.5187ms
+2025-11-23 21:44:42.762 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:44:42.766 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/installHook.js.map - 404 27732 text/html; charset=utf-8 162.3023ms
+2025-11-23 21:44:42.774 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/installHook.js.map, Response status code: 404
+2025-11-23 21:44:43.953 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/js/feather.min.js.map - null null
+2025-11-23 21:44:44.155 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/js/bootstrap.js.map - null null
+2025-11-23 21:44:44.155 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:44:44.159 +06:00 [INF] The file /lib/bootstrap/dist/js/bootstrap.js.map was not modified
+2025-11-23 21:44:44.161 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 21:44:44.163 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/js/bootstrap.js.map - 304 null text/plain 8.1246ms
+2025-11-23 21:44:44.166 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 21:44:44.173 +06:00 [INF] Executed ViewResult - view Error executed in 7.6022ms.
+2025-11-23 21:44:44.176 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 10.2831ms
+2025-11-23 21:44:44.178 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:44:44.180 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/js/feather.min.js.map - 404 27732 text/html; charset=utf-8 227.6349ms
+2025-11-23 21:44:44.186 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/js/feather.min.js.map, Response status code: 404
+2025-11-23 21:44:44.567 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/favicon.png - null null
+2025-11-23 21:44:44.639 +06:00 [INF] Sending file. Request path: '/img/favicon.png'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\favicon.png'
+2025-11-23 21:44:44.646 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/favicon.png - 200 157212 image/png 79.0219ms
+2025-11-23 21:44:59.374 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/installHook.js.map - null null
+2025-11-23 21:44:59.496 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:44:59.499 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 21:44:59.501 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 21:44:59.504 +06:00 [INF] Executed ViewResult - view Error executed in 2.1655ms.
+2025-11-23 21:44:59.506 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 4.1962ms
+2025-11-23 21:44:59.507 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:44:59.509 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/installHook.js.map - 404 27732 text/html; charset=utf-8 135.5131ms
+2025-11-23 21:44:59.518 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/installHook.js.map, Response status code: 404
+2025-11-23 21:45:07.456 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/L1JvbGUvSW5kZXg= - null null
+2025-11-23 21:45:07.467 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI)'
+2025-11-23 21:45:07.475 +06:00 [INF] Route matched with {action = "Index", controller = "Role"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller Hospital.WebUI.Controllers.RoleController (Hospital.WebUI).
+2025-11-23 21:45:07.483 +06:00 [INF] Executing ViewResult, running view Index.
+2025-11-23 21:45:07.487 +06:00 [INF] Executed ViewResult - view Index executed in 4.4935ms.
+2025-11-23 21:45:07.489 +06:00 [INF] Executed action Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI) in 6.4872ms
+2025-11-23 21:45:07.491 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI)'
+2025-11-23 21:45:07.493 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/Role/Index - 200 null text/html; charset=utf-8 36.9541ms
+2025-11-23 21:47:24.242 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/L1JvbGUvSW5kZXg= - null null
+2025-11-23 21:47:24.252 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI)'
+2025-11-23 21:47:24.255 +06:00 [INF] Route matched with {action = "Index", controller = "Role"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller Hospital.WebUI.Controllers.RoleController (Hospital.WebUI).
+2025-11-23 21:47:24.258 +06:00 [INF] Executing ViewResult, running view Index.
+2025-11-23 21:47:24.287 +06:00 [INF] Executed ViewResult - view Index executed in 29.4942ms.
+2025-11-23 21:47:24.290 +06:00 [INF] Executed action Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI) in 32.6568ms
+2025-11-23 21:47:24.293 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI)'
+2025-11-23 21:47:24.295 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/Role/Index - 200 null text/html; charset=utf-8 53.1022ms
+2025-11-23 21:47:24.470 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-23 21:47:24.479 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 9.2845ms
+2025-11-23 21:47:24.501 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_vs/browserLink - null null
+2025-11-23 21:47:24.513 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/installHook.js.map - null null
+2025-11-23 21:47:24.534 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/js/site.js - null null
+2025-11-23 21:47:24.612 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_vs/browserLink - 200 null text/javascript; charset=UTF-8 111.8068ms
+2025-11-23 21:47:24.724 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:47:24.725 +06:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\js\site.js'
+2025-11-23 21:47:24.732 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 21:47:24.733 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/js/site.js - 200 231 text/javascript 199.1942ms
+2025-11-23 21:47:24.736 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 21:47:24.744 +06:00 [INF] Executed ViewResult - view Error executed in 8.5024ms.
+2025-11-23 21:47:24.751 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 15.1764ms
+2025-11-23 21:47:24.753 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:47:24.755 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/installHook.js.map - 404 27732 text/html; charset=utf-8 242.6674ms
+2025-11-23 21:47:24.761 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/installHook.js.map, Response status code: 404
+2025-11-23 21:47:25.759 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/js/feather.min.js.map - null null
+2025-11-23 21:47:26.111 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/js/bootstrap.js.map - null null
+2025-11-23 21:47:26.111 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:47:26.266 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/favicon.png - null null
+2025-11-23 21:47:26.743 +06:00 [INF] The file /lib/bootstrap/dist/js/bootstrap.js.map was not modified
+2025-11-23 21:47:26.763 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 21:47:26.769 +06:00 [INF] Sending file. Request path: '/img/favicon.png'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\favicon.png'
+2025-11-23 21:47:26.774 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/js/bootstrap.js.map - 304 null text/plain 760.156ms
+2025-11-23 21:47:26.781 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 21:47:26.832 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/favicon.png - 499 157212 image/png 565.543ms
+2025-11-23 21:47:26.838 +06:00 [INF] Executed ViewResult - view Error executed in 57.1754ms.
+2025-11-23 21:47:26.852 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 71.3899ms
+2025-11-23 21:47:26.856 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:47:26.859 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/js/feather.min.js.map - 404 27732 text/html; charset=utf-8 1099.8126ms
+2025-11-23 21:47:26.868 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/js/feather.min.js.map, Response status code: 404
+2025-11-23 21:48:49.898 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/L1JvbGUvSW5kZXg= - null null
+2025-11-23 21:48:49.910 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI)'
+2025-11-23 21:48:49.912 +06:00 [INF] Route matched with {action = "Index", controller = "Role"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller Hospital.WebUI.Controllers.RoleController (Hospital.WebUI).
+2025-11-23 21:48:49.920 +06:00 [INF] Executing ViewResult, running view Index.
+2025-11-23 21:48:49.942 +06:00 [INF] Executed ViewResult - view Index executed in 23.0207ms.
+2025-11-23 21:48:49.944 +06:00 [INF] Executed action Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI) in 25.0624ms
+2025-11-23 21:48:49.946 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI)'
+2025-11-23 21:48:49.948 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/Role/Index - 200 null text/html; charset=utf-8 50.5647ms
+2025-11-23 21:48:50.115 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-23 21:48:50.150 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/installHook.js.map - null null
+2025-11-23 21:48:50.139 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/js/site.js - null null
+2025-11-23 21:48:50.140 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_vs/browserLink - null null
+2025-11-23 21:48:50.154 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 38.5976ms
+2025-11-23 21:48:50.355 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:48:50.358 +06:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\js\site.js'
+2025-11-23 21:48:50.369 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_vs/browserLink - 200 null text/javascript; charset=UTF-8 229.0183ms
+2025-11-23 21:48:50.374 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/js/site.js - 200 231 text/javascript 234.8832ms
+2025-11-23 21:48:50.375 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 21:48:50.389 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 21:48:50.393 +06:00 [INF] Executed ViewResult - view Error executed in 5.3129ms.
+2025-11-23 21:48:50.395 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 7.5233ms
+2025-11-23 21:48:50.399 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:48:50.403 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/installHook.js.map - 404 27732 text/html; charset=utf-8 253.1458ms
+2025-11-23 21:48:50.408 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/installHook.js.map, Response status code: 404
+2025-11-23 21:48:51.358 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/js/feather.min.js.map - null null
+2025-11-23 21:48:51.635 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/js/bootstrap.js.map - null null
+2025-11-23 21:48:51.701 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:48:51.705 +06:00 [INF] The file /lib/bootstrap/dist/js/bootstrap.js.map was not modified
+2025-11-23 21:48:51.706 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 21:48:51.710 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 21:48:51.713 +06:00 [INF] Executed ViewResult - view Error executed in 2.7305ms.
+2025-11-23 21:48:51.707 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/js/bootstrap.js.map - 304 null text/plain 72.5933ms
+2025-11-23 21:48:51.720 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 10.0012ms
+2025-11-23 21:48:51.739 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:48:51.741 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/js/feather.min.js.map - 404 27732 text/html; charset=utf-8 382.7423ms
+2025-11-23 21:48:51.754 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/js/feather.min.js.map, Response status code: 404
+2025-11-23 21:48:51.880 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/favicon.png - null null
+2025-11-23 21:48:51.901 +06:00 [INF] Sending file. Request path: '/img/favicon.png'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\favicon.png'
+2025-11-23 21:48:52.120 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/favicon.png - 200 157212 image/png 240.1896ms
+2025-11-23 21:48:56.276 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/installHook.js.map - null null
+2025-11-23 21:48:56.666 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:48:56.676 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 21:48:56.679 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 21:48:56.742 +06:00 [INF] Executed ViewResult - view Error executed in 62.777ms.
+2025-11-23 21:48:56.750 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 71.5227ms
+2025-11-23 21:48:56.756 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:48:56.758 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/installHook.js.map - 404 27732 text/html; charset=utf-8 482.5219ms
+2025-11-23 21:48:56.795 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/installHook.js.map, Response status code: 404
+2025-11-23 21:49:58.490 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/L1JvbGUvSW5kZXg= - null null
+2025-11-23 21:49:58.500 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI)'
+2025-11-23 21:49:58.502 +06:00 [INF] Route matched with {action = "Index", controller = "Role"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller Hospital.WebUI.Controllers.RoleController (Hospital.WebUI).
+2025-11-23 21:49:58.506 +06:00 [INF] Executing ViewResult, running view Index.
+2025-11-23 21:49:58.569 +06:00 [INF] Executed ViewResult - view Index executed in 64.3467ms.
+2025-11-23 21:49:58.572 +06:00 [INF] Executed action Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI) in 66.9309ms
+2025-11-23 21:49:58.574 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI)'
+2025-11-23 21:49:58.576 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/Role/Index - 200 null text/html; charset=utf-8 85.8745ms
+2025-11-23 21:49:58.704 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_vs/browserLink - null null
+2025-11-23 21:49:58.708 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-23 21:49:58.787 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/installHook.js.map - null null
+2025-11-23 21:49:58.812 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 104.7055ms
+2025-11-23 21:49:58.813 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_vs/browserLink - 200 null text/javascript; charset=UTF-8 108.971ms
+2025-11-23 21:49:58.972 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:49:58.982 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 21:49:58.986 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 21:49:58.993 +06:00 [INF] Executed ViewResult - view Error executed in 6.5935ms.
+2025-11-23 21:49:58.995 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 9.1418ms
+2025-11-23 21:49:58.998 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:49:59.000 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/installHook.js.map - 404 27422 text/html; charset=utf-8 213.2415ms
+2025-11-23 21:49:59.005 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/installHook.js.map, Response status code: 404
+2025-11-23 21:49:59.854 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/js/feather.min.js.map - null null
+2025-11-23 21:49:59.856 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/js/bootstrap.js.map - null null
+2025-11-23 21:50:00.015 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:50:00.018 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 21:50:00.017 +06:00 [INF] The file /lib/bootstrap/dist/js/bootstrap.js.map was not modified
+2025-11-23 21:50:00.022 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 21:50:00.025 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/js/bootstrap.js.map - 304 null text/plain 169.2072ms
+2025-11-23 21:50:00.029 +06:00 [INF] Executed ViewResult - view Error executed in 7.7715ms.
+2025-11-23 21:50:00.058 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 36.2286ms
+2025-11-23 21:50:00.060 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:50:00.062 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/js/feather.min.js.map - 404 27422 text/html; charset=utf-8 207.2219ms
+2025-11-23 21:50:00.076 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/js/feather.min.js.map, Response status code: 404
+2025-11-23 21:50:00.952 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/installHook.js.map - null null
+2025-11-23 21:50:01.401 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:50:01.403 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 21:50:01.406 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 21:50:01.408 +06:00 [INF] Executed ViewResult - view Error executed in 1.8863ms.
+2025-11-23 21:50:01.410 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 3.5893ms
+2025-11-23 21:50:01.420 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:50:01.422 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/installHook.js.map - 404 27422 text/html; charset=utf-8 469.7498ms
+2025-11-23 21:50:01.440 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/installHook.js.map, Response status code: 404
+2025-11-23 21:50:01.733 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/js/bootstrap.js.map - null null
+2025-11-23 21:50:01.738 +06:00 [INF] The file /lib/bootstrap/dist/js/bootstrap.js.map was not modified
+2025-11-23 21:50:01.740 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/js/bootstrap.js.map - 304 null text/plain 6.3754ms
+2025-11-23 21:51:25.718 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/L1JvbGUvSW5kZXg= - null null
+2025-11-23 21:51:25.733 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI)'
+2025-11-23 21:51:25.739 +06:00 [INF] Route matched with {action = "Index", controller = "Role"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller Hospital.WebUI.Controllers.RoleController (Hospital.WebUI).
+2025-11-23 21:51:25.743 +06:00 [INF] Executing ViewResult, running view Index.
+2025-11-23 21:51:25.802 +06:00 [INF] Executed ViewResult - view Index executed in 60.7999ms.
+2025-11-23 21:51:25.804 +06:00 [INF] Executed action Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI) in 62.8162ms
+2025-11-23 21:51:25.806 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI)'
+2025-11-23 21:51:25.808 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/Role/Index - 200 null text/html; charset=utf-8 89.9588ms
+2025-11-23 21:51:25.926 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-23 21:51:25.932 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 5.1037ms
+2025-11-23 21:51:25.945 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_vs/browserLink - null null
+2025-11-23 21:51:25.979 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/installHook.js.map - null null
+2025-11-23 21:51:25.981 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/js/site.js - null null
+2025-11-23 21:51:26.003 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_vs/browserLink - 200 null text/javascript; charset=UTF-8 58.2078ms
+2025-11-23 21:51:26.177 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:51:26.183 +06:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\js\site.js'
+2025-11-23 21:51:26.191 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/js/site.js - 200 231 text/javascript 209.8422ms
+2025-11-23 21:51:26.194 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 21:51:26.205 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 21:51:26.212 +06:00 [INF] Executed ViewResult - view Error executed in 7.675ms.
+2025-11-23 21:51:26.214 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 9.7397ms
+2025-11-23 21:51:26.217 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:51:26.219 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/installHook.js.map - 404 27422 text/html; charset=utf-8 239.5338ms
+2025-11-23 21:51:26.229 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/installHook.js.map, Response status code: 404
+2025-11-23 21:51:27.073 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/js/feather.min.js.map - null null
+2025-11-23 21:51:27.196 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:51:27.200 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 21:51:27.226 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 21:51:27.229 +06:00 [INF] Executed ViewResult - view Error executed in 2.6903ms.
+2025-11-23 21:51:27.231 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 5.24ms
+2025-11-23 21:51:27.233 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:51:27.235 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/js/feather.min.js.map - 404 27422 text/html; charset=utf-8 161.9703ms
+2025-11-23 21:51:27.246 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/js/feather.min.js.map, Response status code: 404
+2025-11-23 21:51:27.268 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/js/bootstrap.js.map - null null
+2025-11-23 21:51:27.279 +06:00 [INF] The file /lib/bootstrap/dist/js/bootstrap.js.map was not modified
+2025-11-23 21:51:27.281 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/js/bootstrap.js.map - 304 null text/plain 12.5676ms
+2025-11-23 21:51:28.142 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/favicon.png - null null
+2025-11-23 21:51:28.147 +06:00 [INF] Sending file. Request path: '/img/favicon.png'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\favicon.png'
+2025-11-23 21:51:28.154 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/favicon.png - 200 157212 image/png 12.3438ms
+2025-11-23 21:51:43.544 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/installHook.js.map - null null
+2025-11-23 21:51:43.736 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:51:43.738 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 21:51:43.743 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 21:51:43.751 +06:00 [INF] Executed ViewResult - view Error executed in 8.0229ms.
+2025-11-23 21:51:43.753 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 9.9823ms
+2025-11-23 21:51:43.755 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:51:43.771 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/installHook.js.map - 404 27422 text/html; charset=utf-8 227.6424ms
+2025-11-23 21:51:43.786 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/installHook.js.map, Response status code: 404
+2025-11-23 21:51:46.118 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/L1JvbGUvSW5kZXg= - null null
+2025-11-23 21:51:46.131 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI)'
+2025-11-23 21:51:46.133 +06:00 [INF] Route matched with {action = "Index", controller = "Role"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller Hospital.WebUI.Controllers.RoleController (Hospital.WebUI).
+2025-11-23 21:51:46.136 +06:00 [INF] Executing ViewResult, running view Index.
+2025-11-23 21:51:46.139 +06:00 [INF] Executed ViewResult - view Index executed in 2.951ms.
+2025-11-23 21:51:46.142 +06:00 [INF] Executed action Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI) in 5.7025ms
+2025-11-23 21:51:46.146 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI)'
+2025-11-23 21:51:46.148 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/Role/Index - 200 null text/html; charset=utf-8 29.5802ms
+2025-11-23 21:51:46.284 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_vs/browserLink - null null
+2025-11-23 21:51:46.286 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-23 21:51:46.305 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 19.317ms
+2025-11-23 21:51:46.321 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_vs/browserLink - 200 null text/javascript; charset=UTF-8 36.856ms
+2025-11-23 21:51:46.389 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/installHook.js.map - null null
+2025-11-23 21:51:46.713 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:51:46.716 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 21:51:46.719 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 21:51:46.722 +06:00 [INF] Executed ViewResult - view Error executed in 2.6958ms.
+2025-11-23 21:51:46.724 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 5.0169ms
+2025-11-23 21:51:46.730 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:51:46.732 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/installHook.js.map - 404 27422 text/html; charset=utf-8 342.5516ms
+2025-11-23 21:51:46.737 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/installHook.js.map, Response status code: 404
+2025-11-23 21:51:47.472 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/js/feather.min.js.map - null null
+2025-11-23 21:51:47.472 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/js/bootstrap.js.map - null null
+2025-11-23 21:51:47.695 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:51:47.699 +06:00 [INF] The file /lib/bootstrap/dist/js/bootstrap.js.map was not modified
+2025-11-23 21:51:47.700 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 21:51:47.703 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/js/bootstrap.js.map - 304 null text/plain 230.7558ms
+2025-11-23 21:51:47.706 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 21:51:47.714 +06:00 [INF] Executed ViewResult - view Error executed in 8.027ms.
+2025-11-23 21:51:47.716 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 10.6145ms
+2025-11-23 21:51:47.719 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:51:47.722 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/js/feather.min.js.map - 404 27422 text/html; charset=utf-8 250.0511ms
+2025-11-23 21:51:47.732 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/js/feather.min.js.map, Response status code: 404
+2025-11-23 21:51:48.005 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/installHook.js.map - null null
+2025-11-23 21:51:48.332 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:51:48.334 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 21:51:48.337 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 21:51:48.339 +06:00 [INF] Executed ViewResult - view Error executed in 2.3732ms.
+2025-11-23 21:51:48.343 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 6.7515ms
+2025-11-23 21:51:48.346 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:51:48.348 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/installHook.js.map - 404 27422 text/html; charset=utf-8 343.0233ms
+2025-11-23 21:51:48.354 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/installHook.js.map, Response status code: 404
+2025-11-23 21:53:49.545 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/L1JvbGUvSW5kZXg= - null null
+2025-11-23 21:53:49.564 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI)'
+2025-11-23 21:53:49.573 +06:00 [INF] Route matched with {action = "Index", controller = "Role"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller Hospital.WebUI.Controllers.RoleController (Hospital.WebUI).
+2025-11-23 21:53:49.578 +06:00 [INF] Executing ViewResult, running view Index.
+2025-11-23 21:53:49.597 +06:00 [INF] Executed ViewResult - view Index executed in 19.8542ms.
+2025-11-23 21:53:49.600 +06:00 [INF] Executed action Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI) in 23.4321ms
+2025-11-23 21:53:49.603 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI)'
+2025-11-23 21:53:49.606 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/Role/Index - 200 null text/html; charset=utf-8 61.2465ms
+2025-11-23 21:53:49.824 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-23 21:53:49.865 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/js/site.js - null null
+2025-11-23 21:53:49.882 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_vs/browserLink - null null
+2025-11-23 21:53:49.885 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/installHook.js.map - null null
+2025-11-23 21:53:49.907 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 82.9837ms
+2025-11-23 21:53:49.926 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_vs/browserLink - 200 null text/javascript; charset=UTF-8 44.1212ms
+2025-11-23 21:53:49.913 +06:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\js\site.js'
+2025-11-23 21:53:50.085 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:53:50.093 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/js/site.js - 200 231 text/javascript 228.1419ms
+2025-11-23 21:53:50.096 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 21:53:50.103 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 21:53:50.107 +06:00 [INF] Executed ViewResult - view Error executed in 4.5969ms.
+2025-11-23 21:53:50.110 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 7.1346ms
+2025-11-23 21:53:50.113 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:53:50.115 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/installHook.js.map - 404 27422 text/html; charset=utf-8 229.6194ms
+2025-11-23 21:53:50.121 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/installHook.js.map, Response status code: 404
+2025-11-23 21:53:51.034 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/js/feather.min.js.map - null null
+2025-11-23 21:53:51.372 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/js/bootstrap.js.map - null null
+2025-11-23 21:53:51.372 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:53:51.378 +06:00 [INF] The file /lib/bootstrap/dist/js/bootstrap.js.map was not modified
+2025-11-23 21:53:51.380 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 21:53:51.382 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/js/bootstrap.js.map - 304 null text/plain 10.1319ms
+2025-11-23 21:53:51.409 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 21:53:51.416 +06:00 [INF] Executed ViewResult - view Error executed in 7.0449ms.
+2025-11-23 21:53:51.444 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 35.3169ms
+2025-11-23 21:53:51.449 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:53:51.451 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/js/feather.min.js.map - 404 27422 text/html; charset=utf-8 417.3436ms
+2025-11-23 21:53:51.466 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/js/feather.min.js.map, Response status code: 404
+2025-11-23 21:53:51.598 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/favicon.png - null null
+2025-11-23 21:53:51.629 +06:00 [INF] Sending file. Request path: '/img/favicon.png'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\favicon.png'
+2025-11-23 21:53:51.634 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/favicon.png - 499 157212 image/png 35.5415ms
+2025-11-23 21:53:53.513 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/installHook.js.map - null null
+2025-11-23 21:53:53.967 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:53:53.996 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 21:53:53.999 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 21:53:54.004 +06:00 [INF] Executed ViewResult - view Error executed in 4.4738ms.
+2025-11-23 21:53:54.009 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 10.2219ms
+2025-11-23 21:53:54.012 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:53:54.014 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/installHook.js.map - 404 27422 text/html; charset=utf-8 500.9283ms
+2025-11-23 21:53:54.027 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/installHook.js.map, Response status code: 404
+2025-11-23 21:55:33.726 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/L1JvbGUvSW5kZXg= - null null
+2025-11-23 21:55:33.734 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI)'
+2025-11-23 21:55:33.737 +06:00 [INF] Route matched with {action = "Index", controller = "Role"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller Hospital.WebUI.Controllers.RoleController (Hospital.WebUI).
+2025-11-23 21:55:33.744 +06:00 [INF] Executing ViewResult, running view Index.
+2025-11-23 21:55:33.762 +06:00 [INF] Executed ViewResult - view Index executed in 20.7857ms.
+2025-11-23 21:55:33.764 +06:00 [INF] Executed action Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI) in 22.9329ms
+2025-11-23 21:55:33.767 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.RoleController.Index (Hospital.WebUI)'
+2025-11-23 21:55:33.769 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/Role/Index - 200 null text/html; charset=utf-8 42.5512ms
+2025-11-23 21:55:33.938 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-23 21:55:33.966 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/_vs/browserLink - null null
+2025-11-23 21:55:33.959 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/js/site.js - null null
+2025-11-23 21:55:33.989 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/installHook.js.map - null null
+2025-11-23 21:55:34.000 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 61.4768ms
+2025-11-23 21:55:34.024 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/_vs/browserLink - 200 null text/javascript; charset=UTF-8 58.5719ms
+2025-11-23 21:55:34.018 +06:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\js\site.js'
+2025-11-23 21:55:34.173 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:55:34.184 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/js/site.js - 200 231 text/javascript 225.1833ms
+2025-11-23 21:55:34.186 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 21:55:34.191 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 21:55:34.195 +06:00 [INF] Executed ViewResult - view Error executed in 4.4269ms.
+2025-11-23 21:55:34.198 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 6.9464ms
+2025-11-23 21:55:34.200 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:55:34.202 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/installHook.js.map - 404 27422 text/html; charset=utf-8 216.6797ms
+2025-11-23 21:55:34.208 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/installHook.js.map, Response status code: 404
+2025-11-23 21:55:35.136 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/js/feather.min.js.map - null null
+2025-11-23 21:55:35.185 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/js/bootstrap.js.map - null null
+2025-11-23 21:55:35.244 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:55:35.245 +06:00 [INF] The file /lib/bootstrap/dist/js/bootstrap.js.map was not modified
+2025-11-23 21:55:35.249 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 21:55:35.250 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/lib/bootstrap/dist/js/bootstrap.js.map - 304 null text/plain 65.2212ms
+2025-11-23 21:55:35.254 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 21:55:35.274 +06:00 [INF] Executed ViewResult - view Error executed in 20.4479ms.
+2025-11-23 21:55:35.276 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 22.0139ms
+2025-11-23 21:55:35.292 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:55:35.295 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/js/feather.min.js.map - 404 27422 text/html; charset=utf-8 158.6809ms
+2025-11-23 21:55:35.323 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/js/feather.min.js.map, Response status code: 404
+2025-11-23 21:55:35.374 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/img/favicon.png - null null
+2025-11-23 21:55:35.394 +06:00 [INF] Sending file. Request path: '/img/favicon.png'. Physical path: 'E:\asp\Hospital\Hospital.WebUI\wwwroot\img\favicon.png'
+2025-11-23 21:55:35.402 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/img/favicon.png - 200 157212 image/png 27.395ms
+2025-11-23 21:55:41.153 +06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5025/installHook.js.map - null null
+2025-11-23 21:55:41.572 +06:00 [INF] Executing endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:55:41.575 +06:00 [INF] Route matched with {action = "Error", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Error() on controller Hospital.WebUI.Controllers.HomeController (Hospital.WebUI).
+2025-11-23 21:55:41.577 +06:00 [INF] Executing ViewResult, running view Error.
+2025-11-23 21:55:41.580 +06:00 [INF] Executed ViewResult - view Error executed in 2.6903ms.
+2025-11-23 21:55:41.584 +06:00 [INF] Executed action Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI) in 7.1957ms
+2025-11-23 21:55:41.586 +06:00 [INF] Executed endpoint 'Hospital.WebUI.Controllers.HomeController.Error (Hospital.WebUI)'
+2025-11-23 21:55:41.588 +06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5025/installHook.js.map - 404 27422 text/html; charset=utf-8 435.6004ms
+2025-11-23 21:55:41.599 +06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5025/installHook.js.map, Response status code: 404
